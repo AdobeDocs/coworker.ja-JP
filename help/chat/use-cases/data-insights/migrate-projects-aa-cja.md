@@ -48,7 +48,7 @@ Coworkerは、プロジェクト内のディメンションと指標がCustomer 
 
 ## AAからCJAへのステップバイステッププランから始める
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508677/?captions=jpn&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >
