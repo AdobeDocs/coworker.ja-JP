@@ -45,7 +45,7 @@ CX Enterprise CoworkerのACA実装ガイドでは、Content Analyticsを既存�
 - 既存のCJA導入とスタンドアロンのContent Analytics導入のプランの違い。
 - 進捗状況の追跡、前提条件の修正、実装タスクのCSVおよびJiraへのエクスポート方法。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508620/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508669/?captions=jpn&learn=on&enablevpops)
 
 ## 既存のCJA デプロイメントへのContent Analyticsの追加
 
