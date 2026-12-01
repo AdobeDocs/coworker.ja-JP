@@ -4,10 +4,10 @@ title: 共同作業者チャットワークフロー
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 0089deb08fffb7ff7318d3b8ad0d89d465999793
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '9483'
-ht-degree: 8%
+source-wordcount: '9536'
+ht-degree: 9%
 ---
 # 共同作業者チャットワークフロー {#use-cases}
 
@@ -154,8 +154,8 @@ ht-degree: 8%
 | [ビジネスパフォーマンス分析](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-analyze){target="_blank"} | ジャーニーのパフォーマンスを分析し、パフォーマンスの低いジャーニーを最適化するための具体的な機会を特定します。<br> トレンド、ボトルネック、期待できる要因などを明らかにし、エンゲージメントとコンバージョンを向上させます。<br> ビジネスパフォーマンスのインサイトに基づいて、ジャーニーのデザイン、ターゲティング、メッセージ戦略を調整するための、実用的なレコメンデーションを取得します。 | ジャーニー分析 | Adobe Journey Optimizer（AJO） | 「ジャーニー[ジャーニー名]のパフォーマンスを分析し、最適化を推奨します。」 <br> 「ジャーニー[ジャーニー名]が先月と比較してパフォーマンスが低いのはなぜですか？」 <br> 「ジャーニー[ジャーニー名]のパフォーマンスを向上させるにはどうすればよいですか？」 <br> 「ジャーニーの[ジャーニー名]のどの部分が、コンバージョンまたはエンゲージメントを制限している可能性がありますか？」 |
 | [&#x200B; ジャーニーの健全性の分析](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-analyze){target="_blank"} | 設定の健全性の問題について、ジャーニーのインベントリを監査します。<br> 欠けている一般的な名前、古いドラフトまたはライブジャーニー、大規模なジャーニー、既存のクローズドジャーニー、類似のアクション名やイベント名などを検索できます。<br> 設定のクリーンアップとスタビライズに関する推奨事項を取得します。 | ジャーニー分析 | Adobe Journey Optimizer（AJO） | 「自分のジャーニー設定を監査します。」 <br> 「どのジャーニーが古くなっているか、またはクリーンアップが必要か？」 |
 | [&#x200B; ジャーニーのバージョンを比較](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-analyze){target="_blank"} | 2つのジャーニーバージョンを比較し、ノード、接続、ジャーニーレベルのプロパティ変更の構造化された差分を確認します | `journey-analyze-version-comparison` | Adobe Journey Optimizer（AJO） | 「ウェルカムジャーニーのバージョン 2と3を比較」 <br> 「これら2つのジャーニーバージョン間で何が変更されたか？」 |
-| [&#x200B; ジャーニーを通じてプロファイルを追跡](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#trace-journey-profile){target="_blank"} | 公開されたジャーニーの読み取り専用プロファイルレベルの実行データを取得します。<br> 各ノードに入ったプロファイルの数と、分岐の分割方法を確認できます。<br> エラーが発生したプロファイルとその理由を検索するか、単一のプロファイルのノードごとのパスに従います。 | トレースジャーニープロファイル | Adobe Journey Optimizer（AJO） | 「[ジャーニー名]を通じてプロファイルをトレースします。」 <br> 「過去7日間に[ジャーニー名]でエラーが発生したプロファイル、その理由は何ですか？」 <br> 「プロファイル [IDまたは電子メール ]の[ジャーニー名]経由のパスを表示する」 |
-| [&#x200B; ジャーニー実行タイムラインの分析](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-execution-timeline){target="_blank"} | オーディエンス読み込みジャーニーのバッチのエンドツーエンドのタイムラインを取得します。<br> オーディエンスの書き出し、ジャーニーの実行、配信の開始と終了にかかる時間を確認できます。<br> 入力、終了、または実行時間について、プロファイルレベルのP95およびP99を取得します。 | ジャーニーの実行タイムライン | Adobe Journey Optimizer（AJO） | 「オーディエンスの読み取りジャーニー[ジャーニー名]が実行されるまでにどのくらいの時間がかかりましたか？」 <br> 「[ジャーニー名]のオーディエンスのエクスポート、ジャーニーの実行、配信のタイムラインをバッチで表示します。」 <br> 「どの[ジャーニー名]のバッチが最も時間がかかり、どの段階で遅延が発生しましたか？」 |
+| [&#x200B; ジャーニーを通じてプロファイルを追跡](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#trace-journey-profile){target="_blank"} | 公開されたジャーニーの読み取り専用プロファイルレベルの実行データを取得します。<br> 各ノードに入ったプロファイルの数と、分岐の分割方法を確認できます。<br> エラーが発生したプロファイルとその理由を検索するか、単一のプロファイルのノードごとのパスに従います。 | ジャーニープロファイルを追跡 | Adobe Journey Optimizer（AJO） | 「[ジャーニー名]を通じてプロファイルをトレースします。」 <br> 「過去7日間に[ジャーニー名]でエラーが発生したプロファイル、その理由は何ですか？」 <br> 「プロファイル [IDまたは電子メール ]の[ジャーニー名]経由のパスを表示する」 |
+| [&#x200B; ジャーニー実行タイムラインの分析](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-execution-timeline){target="_blank"} | オーディエンス読み込みジャーニーのバッチのエンドツーエンドのタイムラインを取得します。<br> オーディエンスの書き出し、ジャーニーの実行、配信の開始と終了にかかる時間を確認できます。<br> 入力、終了、または実行時間について、プロファイルレベルのP95およびP99を取得します。 | ジャーニー実行タイムライン | Adobe Journey Optimizer（AJO） | 「オーディエンスの読み取りジャーニー[ジャーニー名]が実行されるまでにどのくらいの時間がかかりましたか？」 <br> 「[ジャーニー名]のオーディエンスのエクスポート、ジャーニーの実行、配信のタイムラインをバッチで表示します。」 <br> 「どの[ジャーニー名]のバッチが最も時間がかかり、どの段階で遅延が発生しましたか？」 |
 
 **関連情報**
 
@@ -176,7 +176,7 @@ ht-degree: 8%
 | [&#x200B; コンテンツ概要の作成](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 承認済みのキャンペーンの方向性を、オファー、トーン、キーメッセージ、チャネル、ロケール、バリエーション、必要なコンテンツの要件に変換します。 | `content-brief` | Adobe Journey Optimizer（AJO） | 「この概要を、米国の購読を中断したユーザー向けの親しみやすいウィンバックメールの作成要件に変換してください。内容には、日曜日まで 20％ オフを含め、KPI は CTR とします。」 |
 | [画像の生成](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | ヒーロー画像、切り抜き、オーバーレイ、バリエーション、署名済みアセットなど、承認済みプレースメントのキャンペーンビジュアルを作成または変換します。 | `generate-image` | Adobe Journey Optimizer（AJO） | 「承認済みのブランドの指示に従って、この春のセールのメール用のプレミアムなヒーロー画像を生成してください。」 |
 | [&#x200B; チャネルコンテンツを保存](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 承認されたキャンペーンコンテンツをドラフトアセットとして保存するか、AJOなどのサポートされているアクションソリューションでソーステンプレートに入力します。 | `save-channel-content` | Adobe Journey Optimizer（AJO） | 「承認済みのコンテンツをソーステンプレートに入力し、レビューの準備を整えてください。」 |
-| [&#x200B; コンテンツの修正と再生成](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 文言、トーン、翻訳、件名、CTA、レビュー結果など、既存のキャンペーンコンテンツに変更を加えて調整できます。 | `revise-regenerate-content` | Adobe Journey Optimizer（AJO） | 「承認済みのオファーと CTA を維持しながら、より暖かみのあるトーンにしてください。」 |
+| [&#x200B; コンテンツの修正と再生成](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 確定した変更を、既存のキャンペーンのコンテンツ (文言、トーン、翻訳、件名、コールトゥアクションなど) に適用し、結果を確認します。 | `revise-regenerate-content` | Adobe Journey Optimizer（AJO） | 「承認済みのオファーと CTA を維持しながら、より暖かみのあるトーンにしてください。」 |
 
 **関連情報**
 
@@ -308,6 +308,8 @@ Adobe Journey OptimizerでCoworker Chatを使用して、オーケストレー�
 **関連情報**
 
 * [Adobe Campaignの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/get-started){target="_blank"}では、Adobe Campaign v8の概要を説明しています。
+* [AIの操作](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}では、Adobe Campaign v8でCoworkerと利用可能なスキルの概要が提供されます。
+* [Campaign WebでのAIの操作](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}は、Campaign WebからCoworkerを開く方法を説明し、提案されたプロンプトを一覧表示します。
 
 ## 最適化
 

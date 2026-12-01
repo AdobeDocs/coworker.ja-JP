@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1fd895142c5f222c3a5f47e30390d2cf9072fad1
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '2131'
+source-wordcount: '2141'
 ht-degree: 4%
 ---
 # 同僚とのチャットを始める {#ui-guide}
@@ -25,6 +25,7 @@ Coworker Chatでは、Adobe CX Enterpriseのデータやツールを使用して
 | Real-Time CDP | 今すぐ利用可能 | 近日リリース予定 |
 | Adobe Journey Optimizer | 今すぐ利用可能 | 近日リリース予定 |
 | Adobe Journey Optimizer B2B Edition | 今すぐ利用可能 | 近日リリース予定 |
+| Adobe Campaign v8 | 今すぐ利用可能 | 今すぐ利用可能 |
 | Customer Journey Analytics | 今すぐ利用可能 | 今すぐ利用可能 |
 | Customer Journey Analytics B2B edition | 今すぐ利用可能 | 今すぐ利用可能 |
 | Content Analytics | 今すぐ利用可能 | 今すぐ利用可能 |
@@ -226,7 +227,7 @@ Coworker Chatは機能しますが、その仕組みを追跡し、検証する�
 
 ### サーバーへの接続 {#server}
 
-Server a integrationは、Coworker Chatを、Adobe Journey Optimizer、Real-Time CDP、Target、Workfrontなどの外部ツールやサービスに接続します。
+Server a integrationは、Coworker Chatを、Adobe Journey Optimizer、Adobe Campaign v8、Real-Time CDP、Target、Workfrontなどの外部ツールやサービスに接続します。
 
 1. **[!UICONTROL カスタマイズ]** > **[!UICONTROL ユーザー]** > **[!UICONTROL 統合]**&#x200B;に移動します
 
