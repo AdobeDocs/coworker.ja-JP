@@ -6,10 +6,10 @@ description: CX EnterpriseのAI ツールについてご確認ください。 CX
 solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-source-git-commit: 4c82db341547bf3009009a3fea4a88e294ce6c24
+source-git-commit: 93419d7124f807d8862daab11856b1d3e95afe85
 workflow-type: tm+mt
-source-wordcount: '408'
-ht-degree: 22%
+source-wordcount: '411'
+ht-degree: 21%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -19,6 +19,7 @@ ht-degree: 22%
 - 管理 {#administration}
   - [同僚のアクセス制御](./administration/access-control.md)
   - [Audit Coworker イベント](./administration/audit.md)
+  - {hide-from-toc}[同僚クレジットの管理](./administration/manage-credits.md)
 - 共同作業者チャット {#chat}
   - [さらに詳しく](./chat/overview.md)
   - [同僚とのチャットを始める](./chat/ui-guide.md)

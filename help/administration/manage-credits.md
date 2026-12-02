@@ -1,0 +1,158 @@
+---
+title: Coworkerでのクレジットの管理
+description: クレジットの使用状況を表示する方法、ユーザーの月単位クレジット制限を設定する方法、Adobe CX Enterprise Coworkerのアラートを理解する方法について説明します。 自社の消費量を監視し、支出を管理。
+last-substantial-update: '2026-12-02T00:00:00.000Z'
+level: Beginner
+role: Admin
+hide: true
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+workflow-type: tm+mt
+source-wordcount: '1131'
+ht-degree: 0%
+---
+<!--
+DRAFT. Sources: product demo transcript and the Monetization PRD (December release).
+Remove this comment and all FLAG and TODO comments before commit.
+
+OUT OF SCOPE FOR THIS PAGE (internal, later phases, or hidden at the December release):
+rate card and tiers, credits by action, flat 25 credits per prompt, limits for user groups,
+agent limits and human-vs-agent split, request-more-credits flow, audit of limit changes,
+org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them until they ship.
+-->
+# 同僚でのクレジットの管理 {#manage-credits}
+
+Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユーザーが費やしたクレジット数を確認し、ユーザーに対して毎月のクレジット制限を設定できます。 クレジット制限は、Coworkerの使用状況をライセンス内に保つのに役立ちます。
+
+>[!NOTE]
+>
+>信用管理は徐々に普及しています。 **[!UICONTROL 管理者設定]**&#x200B;に&#x200B;**[!UICONTROL クレジット]**&#x200B;が表示されない場合、組織にはまだクレジットがありません。
+
+<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
+
+## 始める前に {#before-you-begin}
+
+クレジットの使用状況を表示したり、クレジット制限を設定したりするには、共同作業者の管理者である必要があります。 クレジット管理を利用するのにAdobe Experience Platformライセンスは必要ありません。
+
+* 組織には、クレジットを含むCoworker ライセンスが必要です。
+* 組織の&#x200B;**[!UICONTROL システム管理者]**、または[!DNL Adobe Admin Console]の[!DNL Adobe Experience Platform]件中&#x200B;**[!UICONTROL 製品管理者]**&#x200B;である必要があります。 詳しくは、[同僚のアクセス制御](./access-control.md#add-coworker-admins)を参照してください。
+
+管理者ではないユーザーには&#x200B;**[!UICONTROL 管理者設定]**&#x200B;が表示されません。
+
+## クレジット管理の仕組み {#how-credits-work}
+
+各組織には、契約期間の合計ライセンスクレジット数があります。 従業員がクレジットを使用する場合： クレジット管理では、管理者は次の制御を行うことができます。
+
+* **表示：**&#x200B;組織のライセンス済み、使用済み、利用可能なクレジット、使用状況、および各ユーザーの使用状況を表示します。
+* **制限：**&#x200B;各ユーザーに対して月単位のクレジット制限を設定します。
+* **アラート：** ユーザーと管理者は、使用制限に近づくと通知を受け取ります。
+* **履行：** ユーザーが制限に達すると、制限がリセットされるか上限を上げるまで、Coworkerはそのユーザーからの新しいプロンプトをブロックします。
+
+デフォルトでは、制限はオフになっています。 制限を設定するまで、ユーザーに対して何も変更されません。 クレジット制限は個々のユーザーに適用されます。 ユーザーグループの制限はまだ利用できません。
+
+## クレジット管理を開く {#open-credit-management}
+
+1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン &#x200B;](/help/chat/ui-guide.md#sign-in)」を参照してください。
+1. プロファイルメニューを開き、**[!UICONTROL 管理者設定]**&#x200B;を選択します。
+1. Select **[!UICONTROL クレジット]**。
+
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+
+<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+
+## クレジット使用状況の表示 {#view-credit-usage}
+
+使用状況ビューを使用して、組織および各ユーザーの使用状況を監視します。 使用状況データは4時間以内に更新されるため、最近のアクティビティがまだ表示されない場合があります。
+
+1. オープンなクレジット管理： 手順については、「[&#x200B; クレジット管理を開く](#open-credit-management)」を参照してください。
+1. 組織の概要を確認します。次に示します。
+
+   * **[!UICONTROL ライセンス済み]:**&#x200B;契約に含まれるクレジット。
+   * **[!UICONTROL 使用済み]:**&#x200B;組織が使用した同僚のクレジット。
+   * **[!UICONTROL 使用可能]:**&#x200B;残っているクレジット（ライセンス済みマイナス消費）。
+   * **[!UICONTROL 使用状況%]:**&#x200B;使用したライセンス済みクレジットの割合。
+   * **契約期間：**&#x200B;契約の開始日と終了日。
+
+   使用済みクレジットは、ライセンス開始日の記念日にリセットされます。 未使用のクレジットは引き継ぎません。
+
+   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+
+1. クレジット使用状況の推移を確認できます。 月次ビューと累積ビューを切り替え、期間3、6、12か月、またはカスタム範囲を選択します。 累積ビューにはライセンス済みクレジット行が表示されるので、契約が順調に進んでいるかどうかを確認できます。
+
+   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+
+1. ユーザーのテーブルを確認して、各ユーザーが今月使用したクレジット数、制限、使用された制限の割合を確認します。 テーブルを検索、並べ替え、フィルタリングし、CSV ファイルとして書き出すことができます。 この表は、データが最後に更新された日付を示しています。
+
+   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+
+   <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+>[!NOTE]
+>
+>Coworkerに表示されるクレジットは、Coworker クレジットのみをカウントします。 [!DNL Adobe Experience Platform] ライセンス使用時のAI クレジットの合計には、[!DNL Adobe Experience Manager]などの他のエージェントからのクレジットも含まれます。 この2つの数字は、その理由で異なります。
+
+## 月次クレジット制限の設定 {#set-credit-limits}
+
+毎月のクレジット制限を設定し、各ユーザーが支払えるクレジット数を制御できます。 1人のユーザー、ユーザーの選択範囲、またはリストされている全員に対して制限を設定できます。 契約期間に関係なく、各暦月（UTC）の開始時にリセットされる制限があります。
+
+1. オープンなクレジット管理： 手順については、「[&#x200B; クレジット管理を開く](#open-credit-management)」を参照してください。
+1. ユーザーのリストを開きます。
+
+   このリストには、Coworkerにアクセスできるユーザーと技術（サービス）アカウントが含まれます。 Coworkerからブロックされているユーザーは、資格がなく、クレジットを受け取りません。
+
+   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+
+1. Select 1人以上のユーザー。 組織にユーザーが多い場合は、検索またはフィルターを使用してユーザーを見つけます。
+1. Select **[!UICONTROL 制限]**&#x200B;を設定し、次のいずれかのオプションを選択します。
+
+   * **[!UICONTROL 推奨される制限]:**&#x200B;共同作業者は、各ユーザーの月間制限を計算します。 詳しくは、[提案された制限の計算方法](#suggested-limit)を参照してください。
+   * **[!UICONTROL カスタム制限]:**&#x200B;選択したユーザーが毎月使用できるクレジット数を入力します。 例えば、「100」と入力すると、選択した50人のユーザーを1か月あたり100 クレジットに制限できます。 0を入力すると、ユーザーはCoworkerを開きますが、送信プロンプトの送信をブロックできます。
+   * **[!UICONTROL 制限なし]:**&#x200B;選択したユーザーを制限から除外します。 使用状況は引き続き追跡されます。 このオプションは、経営陣や管理者など、Coworkerの機能を検討する必要があるユーザーに使用します。
+
+   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
+
+1. 選択範囲の概要を確認します。
+1. 「**[!UICONTROL 適用]**」を選択します。
+
+   ユーザーリストには、選択した各ユーザーの月間制限が表示されます。 新規ユーザーには、最初に使用するユーザーからデフォルトの制限が適用されます（設定した場合）。
+
+   <!-- TODO: Add screenshot of the limit options and review summary. -->
+
+### 提案された制限の計算方法 {#suggested-limit}
+
+推奨される制限は、毎月利用可能なクレジットを対象ユーザー数で割り、結果を最も近い100 クレジットに丸めます。 毎月の利用可能なクレジットは、現在の契約期間の残りのクレジットを、契約の残りの月で割ったものです。 対象ユーザーは、Coworkerにアクセスできるユーザーで、免除されないユーザーです。 共同作業者は、契約が更新されたときに提案を再計算します。
+
+<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
+
+## アラートと制限について {#alerts-and-enforcement}
+
+Coworkerは、使用が月間制限に近づくとユーザーと管理者に通知し、ユーザーが月間制限に達すると制限を適用します。 アラートは、制限を設定した後にのみ開始されます。
+
+| 用途 | 利用者に表示される情報 | 管理者が受け取る内容 |
+| --- | --- | --- |
+| 上限の80%または90% | プロンプトバーの上に警告と通知を表示します（毎月、しきい値ごとに1回）。 | 組織内の最初のユーザーが80%に達すると、管理者は1つの即時通知を受け取ります。 その後、ユーザーは週次サマリーに表示されます。 |
+| 上限の100% | 新しいプロンプトはブロックされます。 プロンプトバーは無効になっており、誰に連絡すべきかを示すメッセージが表示されます。 | 週別サマリーには、制限に達したユーザーが含まれます。 |
+
+次の点に注意してください。
+
+* 既に開始したプロンプトは、ユーザーが上限を超えても常に完了します。 チームメンバーは、各プロンプトが開始される前に制限を確認します。
+* ブロックは、ユーザーが制限を超えてから最大20分後に有効になります。
+* 毎週の要約は、月曜日の09:00 UTCに送信されます。 制限の80%以上のユーザー数と、個人名のない100%のユーザー数を示します。 日や時間は変えられません。
+* 通知は、通知設定で選択した各人物が選択したチャネルに送信されます。 ユーザーと管理者には専用のメールが届きません。
+* 例えば、組織全体のライセンス済みクレジットの80%に達した場合など、組織レベルでのアラートはまだ利用できません。
+
+<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
+
+ユーザーがブロックされると、組織の管理者の名前とメールアドレスを一覧表示するダイアログを開くことができます。 ユーザーを続行するには、月間制限を[上げるか削除します](#set-credit-limits)。
+
+<!-- FLAG: Confirm that raising or removing the limit takes effect immediately (PRD notes up to 20 minutes of lead time for enforcement). -->
+
+## このトピックの詳細ヘルプ {#more-help}
+
+* [同僚のアクセス制御](./access-control.md)
+* [Audit Coworker イベント](./audit.md)
