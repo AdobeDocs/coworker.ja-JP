@@ -308,8 +308,8 @@ Adobe Journey OptimizerでCoworker Chatを使用して、オーケストレー�
 **関連情報**
 
 * [Adobe Campaignの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/get-started){target="_blank"}では、Adobe Campaign v8の概要を説明しています。
-* [AIの操作](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}では、Adobe Campaign v8でCoworkerと利用可能なスキルの概要が提供されます。
-* [Campaign WebでのAIの操作](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}は、Campaign WebからCoworkerを開く方法を説明し、提案されたプロンプトを一覧表示します。
+* [AIの操作](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/ai-features){target="_blank"}では、Adobe Campaign v8でCoworkerと利用可能なスキルの概要が提供されます。
+* [Campaign WebでのAIの操作](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/start/ai-features){target="_blank"}は、Campaign WebからCoworkerを開く方法を説明し、提案されたプロンプトを一覧表示します。
 
 ## 最適化
 
