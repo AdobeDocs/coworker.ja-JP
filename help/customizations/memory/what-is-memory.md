@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ Adobe CX Enterprise Coworkerのメモリを使用して、サポートされて�
 1. 同僚がメモリを保存、更新、または削除する際に、チャットで確認カードまたは通知を確認します。
 
 同僚は、要求された環境設定が保存される前に有効かどうかを評価します。
-
-## サポートされていないメモリコンテンツ {#unsupported-memory-content}
-
-明示的なリクエストでは、メモリがサポートする内容を展開できません。 次のコンテンツは、このリリースのメモリスコープ外です。
-
-| コンテンツ | 例 |
-| --- | --- |
-| ビジネスルールやロジック | 解約の定義は、90日間の非アクティブ期間です。 |
-| 用語集または用語マッピング | オンライン注文から特定の分析指標へのマッピング。 |
-| 再利用可能なワークフローや手順 | キャンペーンレポートを準備して公開するための常設手順。 |
-
-作業デフォルトをビジネスの意味から切り離します。 デフォルトのデータビューでは、通常の作業場所を特定できます。 指標、計算、用語マッピングは定義されません。
 
 ## 会話に保存された環境設定 {#saved-preferences-in-conversations}
 
