@@ -34,7 +34,7 @@ Customer Journey AnalyticsまたはAdobe Analytics データでCoworker Chatを�
 * スキル
 * その他
 
-詳しくは、[同僚チャット UI ガイド ](/help/chat/ui-guide.md)を参照してください。
+詳しくは、[同僚チャット UI ガイド &#x200B;](/help/chat/ui-guide.md)を参照してください。
 
 ## 分析機能の統合を確認
 
@@ -46,11 +46,11 @@ Workfrontは、統合によりCustomer Journey AnalyticsとAdobe Analyticsに接
 
    検索フィールドを使用して、使用可能な統合のリストをすばやくフィルタリングします。
 
-   ![ カスタマイズ ページの「統合」タブ。a-mcpを表示するためにフィルタリングされます](assets/coworker-mcp-aa.png)
+   ![&#x200B; カスタマイズ ページの「統合」タブ。a-mcpを表示するためにフィルタリングされます](assets/coworker-mcp-aa.png)
 
 1. （条件付き）統合がリストにない場合は、[!UICONTROL **サーバーを追加**]&#x200B;を選択して追加します。
 
-   詳しくは、入門ガイドの「[ サーバーを接続](/help/chat/ui-guide.md#server)」を参照してください。
+   詳しくは、入門ガイドの「[&#x200B; サーバーを接続](/help/chat/ui-guide.md#server)」を参照してください。
 
 ## 適切なデータビューやレポートスイートに接続する
 
@@ -60,7 +60,7 @@ Customer Journey Analyticsの様々なデータビューやAdobe Analyticsのレ
 
 ### 使用するデータビューまたはレポートスイートを決定する
 
-同僚に回答したい質問の種類を伝え、その情報を提供するためにどのデータビューやレポートスイートにアクセスできるかを尋ねます。 メモリ ](#add-a-data-view-or-report-suite-preference-in-memory)にレポートの既定値を[保存することもできます。
+同僚に回答したい質問の種類を伝え、その情報を提供するためにどのデータビューやレポートスイートにアクセスできるかを尋ねます。 メモリ [&#128279;](#add-a-data-view-or-report-suite-preference-in-memory)にレポートの既定値を保存することもできます。
 
 **あなた：**
 
@@ -102,7 +102,7 @@ Coworker Chatに、デフォルトのデータビューまたはレポートス�
 
 同僚が環境設定を保存したときに、チャットで確認カードまたは通知を確認します。 Coworkerは、後の会話で関連する場合、保存されたデフォルトを適用します。
 
-保存された環境設定では、データアクセスが許可されず、指標が定義されません。 サポートされている環境設定と除外事項については、「[同僚のメモリ ](/help/customizations/memory/what-is-memory.md)」を参照してください。
+保存された環境設定では、データアクセスが許可されず、指標が定義されません。 サポートされている環境設定と除外事項については、「[同僚のメモリ &#x200B;](/help/customizations/memory/what-is-memory.md)」を参照してください。
 
 ## 例：顧客の脱落する箇所の特定
 
@@ -142,7 +142,7 @@ Coworker Chatに、デフォルトのデータビューまたはレポートス�
 
 >[!BEGINSHADEBOX]
 
-![ セッション数、コンバージョン率、およびセッションから購入までの各ステップでの脱落を示すFunnel テーブル ](../../assets/coworker-funnel-response.png)
+![&#x200B; セッション数、コンバージョン率、およびセッションから購入までの各ステップでの脱落を示すFunnel テーブル &#x200B;](../../assets/coworker-funnel-response.png)
 
 これはfunnelの質問です。funnelでコンバージョンを実行し、購入に至るまでの過程で離脱がどこで発生するかを確認します。
 
@@ -191,7 +191,7 @@ Coworker Chatに、デフォルトのデータビューまたはレポートス�
 
 >[!BEGINSHADEBOX]
 
-マーケティングチャネル別にコンバージョン率とドロップオフを示す![Funnel テーブル ](../../assets/coworker-funnel-response2.png)
+マーケティングチャネル別にコンバージョン率とドロップオフを示す![Funnel テーブル &#x200B;](../../assets/coworker-funnel-response2.png)
 
 カスタム **マーケティングチャネル** ディメンションがあります。 ここでfunnelを引き出して、チャネルごとのコンバージョン率を計算し、各チャネルがリークする場所を特定します。
 
@@ -242,7 +242,7 @@ Coworker Chatに、デフォルトのデータビューまたはレポートス�
 
 >[!BEGINSHADEBOX]
 
-デバイスの種類](../../assets/coworker-funnel-response3.png)別にコンバージョン率とドロップオフを示す![Funnel テーブル
+デバイスの種類![&#128279;](../../assets/coworker-funnel-response3.png)別にコンバージョン率とドロップオフを示すFunnel テーブル
 
 **見つかりました：モバイル チェックアウトが壊れています**
 

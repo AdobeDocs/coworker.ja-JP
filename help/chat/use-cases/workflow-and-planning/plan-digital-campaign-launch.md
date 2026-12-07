@@ -75,7 +75,7 @@ Miamiは混沌とした変化の速い市場であるため、Coworkerは自社�
 
 分析に必要なキャンペーンとベンチマークの詳細を提供します。 保存済みメモリの環境設定では、キャンペーンワークフロー全体が保存されたり、パフォーマンスが自動的に監視されたりすることはありません。
 
-保存された環境設定と会話の履歴の違いについては、[同僚のメモリ ](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history)を参照してください。
+保存された環境設定と会話の履歴の違いについては、[同僚のメモリ &#x200B;](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history)を参照してください。
 
 ## B2C マーケティングで同僚が重要な理由
 
