@@ -4,14 +4,14 @@ description: Adobe Adobe CX Enterprise Coworker Chatを設定してCustomer Jour
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # 同僚とのチャットによるデータ分析を始める
 
-Adobe Adobe CX Enterprise Coworker Chatを設定して、Customer Journey Analytics データビューやAdobe Analytics レポートスイートを分析し、次に実際の例を示します。 ユースケース、スキル、ベストプラクティスなど、Coworker Chatで実行できる操作の概要については、[Coworker Chatを使用したデータ分析](/help/chat/use-cases/data-insights/analytics-overview.md)を参照してください。 代わりにCustomer Journey Analytics Analysis WorkspaceのチャットパネルでCoworkerを使用するには、Customer Journey Analytics ガイドの[Coworkerの製品内エクスペリエンスの使用](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-workspace/coworker)を参照してください。
+Adobe Adobe CX Enterprise Coworker Chatを設定して、Customer Journey Analytics データビューやAdobe Analytics レポートスイートを分析し、次に実際の例を示します。 ユースケース、スキル、ベストプラクティスなど、Coworker Chatで実行できる操作の概要については、[Coworker Chatを使用したデータ分析](/help/chat/use-cases/data-insights/analytics-overview.md)を参照してください。 代わりにCustomer Journey Analytics Analysis WorkspaceのチャットパネルでCoworkerを使用するには、Customer Journey Analytics ガイドの[Coworkerの製品内エクスペリエンスの使用](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/coworker)を参照してください。
 
 開始する前に、Coworker Chatのインターフェイスとカスタマイズオプションについて説明し、CoworkerがCustomer Journey AnalyticsまたはAdobe Analyticsと関連するデータビューまたはレポートスイートに接続されていることを確認します。
 
@@ -34,7 +34,7 @@ Customer Journey AnalyticsまたはAdobe Analytics データでCoworker Chatを�
 * スキル
 * その他
 
-詳しくは、[同僚チャット UI ガイド &#x200B;](/help/chat/ui-guide.md)を参照してください。
+詳しくは、[同僚チャット UI ガイド ](/help/chat/ui-guide.md)を参照してください。
 
 ## 分析機能の統合を確認
 
@@ -42,15 +42,15 @@ Workfrontは、統合によりCustomer Journey AnalyticsとAdobe Analyticsに接
 
 1. 共同作業で、左側のパネルで「[!UICONTROL **カスタマイズ**]」を選択します。
 
-1. 「[!UICONTROL **統合**]」タブを選択し、[!UICONTROL **cja-mcp**]&#x200B;および&#x200B;[!UICONTROL **aa-mcp**]&#x200B;が接続サーバーのリストで使用可能であることを確認します。
+1. 「[!UICONTROL **統合**]」タブをSelectし、[!UICONTROL **cja-mcp**]&#x200B;および&#x200B;[!UICONTROL **aa-mcp**]&#x200B;が接続サーバーのリストで使用可能であることを確認します。
 
    検索フィールドを使用して、使用可能な統合のリストをすばやくフィルタリングします。
 
-   ![&#x200B; カスタマイズ ページの「統合」タブ。a-mcpを表示するためにフィルタリングされます](assets/coworker-mcp-aa.png)
+   ![ カスタマイズ ページの「統合」タブ。a-mcpを表示するためにフィルタリングされます](assets/coworker-mcp-aa.png)
 
 1. （条件付き）統合がリストにない場合は、[!UICONTROL **サーバーを追加**]&#x200B;を選択して追加します。
 
-   詳しくは、入門ガイドの「[&#x200B; サーバーを接続](/help/chat/ui-guide.md#server)」を参照してください。
+   詳しくは、入門ガイドの「[ サーバーを接続](/help/chat/ui-guide.md#server)」を参照してください。
 
 ## 適切なデータビューやレポートスイートに接続する
 
@@ -60,7 +60,7 @@ Customer Journey Analyticsの様々なデータビューやAdobe Analyticsのレ
 
 ### 使用するデータビューまたはレポートスイートを決定する
 
-同僚に回答したい質問の種類を伝え、その情報を提供するためにどのデータビューやレポートスイートにアクセスできるかを尋ねます。 また、[&#x200B; データビューまたはレポートスイートをメモリの環境設定として設定することもできます](#add-a-data-view-or-report-suite-preference-in-memory)。
+同僚に回答したい質問の種類を伝え、その情報を提供するためにどのデータビューやレポートスイートにアクセスできるかを尋ねます。 メモリ ](#add-a-data-view-or-report-suite-preference-in-memory)にレポートの既定値を[保存することもできます。
 
 **あなた：**
 
@@ -94,15 +94,15 @@ Customer Journey Analyticsの様々なデータビューやAdobe Analyticsのレ
 
 >[!ENDSHADEBOX]
 
-### メモリにデータビューまたはレポートスイートの環境設定を追加する
+### レポートの既定値の保存 {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Coworker Chatには、すべてのチャットにまたがる情報へのアクセスを提供できるメモリ機能が含まれています。 同僚のメモリに、好みのデータビューまたはレポートスイートを環境設定として追加することをお勧めします。
+Coworker Chatに、デフォルトのデータビューまたはレポートスイートを記憶するように明示的に依頼します。 例えば、デフォルトのデータビューが`Customer lifecycle`であることを確認するように依頼します。
 
-1. Coworker Chatの左側のナビゲーションで、「メモリ」アイコンを選択します。
+また、データセット、ディメンション、フィルターの環境設定をリクエストすることもできます。 共同作業者は、要求された各環境設定が有効かどうかを評価します。
 
-1. メモリーページの&#x200B;[!UICONTROL **保存された環境設定**] セクションで、Coworker Chatでチャットで使用する1つ以上のデータビューまたはレポートスイートを指定します。
+同僚が環境設定を保存したときに、チャットで確認カードまたは通知を確認します。 Coworkerは、後の会話で関連する場合、保存されたデフォルトを適用します。
 
-   ![左側のパネルのメモリ セクション &#x200B;](../../assets/coworker-memory.png)
+保存された環境設定では、データアクセスが許可されず、指標が定義されません。 サポートされている環境設定と除外事項については、「[同僚のメモリ ](/help/customizations/memory/what-is-memory.md)」を参照してください。
 
 ## 例：顧客の脱落する箇所の特定
 
@@ -142,7 +142,7 @@ Coworker Chatには、すべてのチャットにまたがる情報へのアク�
 
 >[!BEGINSHADEBOX]
 
-![&#x200B; セッション数、コンバージョン率、およびセッションから購入までの各ステップでの脱落を示すFunnel テーブル &#x200B;](../../assets/coworker-funnel-response.png)
+![ セッション数、コンバージョン率、およびセッションから購入までの各ステップでの脱落を示すFunnel テーブル ](../../assets/coworker-funnel-response.png)
 
 これはfunnelの質問です。funnelでコンバージョンを実行し、購入に至るまでの過程で離脱がどこで発生するかを確認します。
 
@@ -191,7 +191,7 @@ Coworker Chatには、すべてのチャットにまたがる情報へのアク�
 
 >[!BEGINSHADEBOX]
 
-マーケティングチャネル別にコンバージョン率とドロップオフを示す![Funnel テーブル &#x200B;](../../assets/coworker-funnel-response2.png)
+マーケティングチャネル別にコンバージョン率とドロップオフを示す![Funnel テーブル ](../../assets/coworker-funnel-response2.png)
 
 カスタム **マーケティングチャネル** ディメンションがあります。 ここでfunnelを引き出して、チャネルごとのコンバージョン率を計算し、各チャネルがリークする場所を特定します。
 
@@ -242,7 +242,7 @@ Coworker Chatには、すべてのチャットにまたがる情報へのアク�
 
 >[!BEGINSHADEBOX]
 
-デバイスの種類![&#128279;](../../assets/coworker-funnel-response3.png)別にコンバージョン率とドロップオフを示すFunnel テーブル
+デバイスの種類](../../assets/coworker-funnel-response3.png)別にコンバージョン率とドロップオフを示す![Funnel テーブル
 
 **見つかりました：モバイル チェックアウトが壊れています**
 
@@ -335,7 +335,7 @@ Workfrontでビジュアライゼーションを作成した後、Analysis Works
 
 1. （オプション）任意のユーザーとWorkspace プロジェクトを共有します。
 
-   Analysis Workspaceについて詳しくは、Customer Journey Analytics ドキュメントの[Analysis Workspaceの概要](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-workspace/home)またはAdobe Analytics ドキュメントの[Analysis Workspaceの概要](https://experienceleague.adobe.com/ja/docs/analytics/analyze/analysis-workspace/home)を参照してください。
+   Analysis Workspaceについて詳しくは、Customer Journey Analytics ドキュメントの[Analysis Workspaceの概要](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-workspace/home)またはAdobe Analytics ドキュメントの[Analysis Workspaceの概要](https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/home)を参照してください。
 
 ## 次の手順
 
