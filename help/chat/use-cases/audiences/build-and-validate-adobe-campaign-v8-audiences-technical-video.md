@@ -23,4 +23,4 @@ ht-degree: 0%
 
 CX Enterprise Coworkerを使用して、Adobe Campaign v8でキャンペーン概要をカート放棄オーディエンスに変換する方法を自然な会話で説明します。 このビデオでは、ターゲティングルールを絞り込み、プロファイルの例と条件の内訳を使用して結果を検証し、オーディエンス作成を承認し、Campaignで生成されたワークフローを確認します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509275/?captions=jpn&learn=on)
