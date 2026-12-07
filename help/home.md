@@ -4,9 +4,9 @@ description: Adobe CX Enterprise Coworkerについて学びましょう。組織
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 0400523f673d561b8c30d90ada92b0fc03765f37
 workflow-type: tm+mt
-source-wordcount: '1372'
+source-wordcount: '1374'
 ht-degree: 16%
 ---
 # CX Enterprise Coworkerの概要 {#overview}
@@ -25,7 +25,7 @@ Coworker ChatとCoworker Projectsは、特に記載されている場合を除�
 * **スキル：**&#x200B;一般的な顧客体験タスクには、プレーンマークダウンで再利用可能なプレイブックを使用します。
 * **MCP コネクタ：**&#x200B;組み込みのコネクタまたは独自のコネクタを使用して、管理されたアクセスを通じて、Adobeおよび外部システム全体でアクションを実行します。
 * **ガバナンス：**&#x200B;承認ゲート、Adobe組織から継承された権限、アクション実行前のチェック、監査証跡を通じて、管理を維持します。
-* **メモリ：**&#x200B;組織ルールから個人設定まで、セッション全体で環境設定、決定、修正を適用します。
+* **メモリ：** サポートされているプロフェッショナル設定と作業中のデフォルトを明示的に保存し、会話全体で関連する場合に自動的に適用します。
 * **Collaboration（Coworker プロジェクトのみ）:**&#x200B;すべての関係者を1つのプロジェクトスレッドに保持し、レビュー、承認、およびエージェントの出力をブリーフからローンチまでの作業に結び付けます。
 
 ## エクスペリエンスの選択

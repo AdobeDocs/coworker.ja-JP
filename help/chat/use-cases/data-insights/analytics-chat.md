@@ -4,9 +4,9 @@ description: Adobe Adobe CX Enterprise Coworker Chatを設定してCustomer Jour
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # 同僚とのチャットによるデータ分析を始める
@@ -42,7 +42,7 @@ Workfrontは、統合によりCustomer Journey AnalyticsとAdobe Analyticsに接
 
 1. 共同作業で、左側のパネルで「[!UICONTROL **カスタマイズ**]」を選択します。
 
-1. 「[!UICONTROL **統合**]」タブを選択し、[!UICONTROL **cja-mcp**]&#x200B;および&#x200B;[!UICONTROL **aa-mcp**]&#x200B;が接続サーバーのリストで使用可能であることを確認します。
+1. 「[!UICONTROL **統合**]」タブをSelectし、[!UICONTROL **cja-mcp**]&#x200B;および&#x200B;[!UICONTROL **aa-mcp**]&#x200B;が接続サーバーのリストで使用可能であることを確認します。
 
    検索フィールドを使用して、使用可能な統合のリストをすばやくフィルタリングします。
 
@@ -60,7 +60,7 @@ Customer Journey Analyticsの様々なデータビューやAdobe Analyticsのレ
 
 ### 使用するデータビューまたはレポートスイートを決定する
 
-同僚に回答したい質問の種類を伝え、その情報を提供するためにどのデータビューやレポートスイートにアクセスできるかを尋ねます。 また、[&#x200B; データビューまたはレポートスイートをメモリの環境設定として設定することもできます](#add-a-data-view-or-report-suite-preference-in-memory)。
+同僚に回答したい質問の種類を伝え、その情報を提供するためにどのデータビューやレポートスイートにアクセスできるかを尋ねます。 メモリ [&#128279;](#add-a-data-view-or-report-suite-preference-in-memory)にレポートの既定値を保存することもできます。
 
 **あなた：**
 
@@ -94,15 +94,15 @@ Customer Journey Analyticsの様々なデータビューやAdobe Analyticsのレ
 
 >[!ENDSHADEBOX]
 
-### メモリにデータビューまたはレポートスイートの環境設定を追加する
+### レポートの既定値の保存 {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Coworker Chatには、すべてのチャットにまたがる情報へのアクセスを提供できるメモリ機能が含まれています。 同僚のメモリに、好みのデータビューまたはレポートスイートを環境設定として追加することをお勧めします。
+Coworker Chatに、デフォルトのデータビューまたはレポートスイートを記憶するように明示的に依頼します。 例えば、デフォルトのデータビューが`Customer lifecycle`であることを確認するように依頼します。
 
-1. Coworker Chatの左側のナビゲーションで、「メモリ」アイコンを選択します。
+また、データセット、ディメンション、フィルターの環境設定をリクエストすることもできます。 共同作業者は、要求された各環境設定が有効かどうかを評価します。
 
-1. メモリーページの&#x200B;[!UICONTROL **保存された環境設定**] セクションで、Coworker Chatでチャットで使用する1つ以上のデータビューまたはレポートスイートを指定します。
+同僚が環境設定を保存したときに、チャットで確認カードまたは通知を確認します。 Coworkerは、後の会話で関連する場合、保存されたデフォルトを適用します。
 
-   ![左側のパネルのメモリ セクション &#x200B;](../../assets/coworker-memory.png)
+保存された環境設定では、データアクセスが許可されず、指標が定義されません。 サポートされている環境設定と除外事項については、「[同僚のメモリ &#x200B;](/help/customizations/memory/what-is-memory.md)」を参照してください。
 
 ## 例：顧客の脱落する箇所の特定
 

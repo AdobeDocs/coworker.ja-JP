@@ -6,7 +6,8 @@ description: CX EnterpriseのAI ツールについてご確認ください。 CX
 solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-source-git-commit: 93419d7124f807d8862daab11856b1d3e95afe85
+dummy: true
+source-git-commit: 012a9027de4dc557fcf66bd8454aef1859007150
 workflow-type: tm+mt
 source-wordcount: '411'
 ht-degree: 21%

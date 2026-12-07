@@ -4,9 +4,9 @@ description: Adobe CX Enterprise Coworker Chatを使用して、Customer Journey
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1436'
+source-wordcount: '1407'
 ht-degree: 1%
 ---
 
@@ -93,7 +93,7 @@ Customer Journey AnalyticsまたはAdobe Analytics データの分析には、�
   * データの検証時に比較する特定のレポートスイートとデータビューに名前を付けます。
   * まず分析を完了し、次にCoworker Chatにスキルとして保存してもらいます。その際、わかりやすい名前を付け、どのくらいの頻度で再利用する予定かを書き留めます。
 
-* Coworker Chat メモリに標準的な方向を追加します。 例えば、同じデータビューまたはレポートスイートのデータを常に使用する場合は、それをメモリに追加します。 詳しくは、「共同作業チャットを使用したデータ分析の開始」の「[&#x200B; メモリでのデータビューまたはレポートスイートの環境設定の追加](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)」を参照してください。
+* Coworker Chatに、今後の会話に関連して、デフォルトのデータビューまたはレポートスイートを記憶するように明示的に依頼します。 [&#x200B; レポートの既定値の保存](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)を参照してください。
 
 ## 次の手順
 

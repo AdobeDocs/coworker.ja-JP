@@ -4,9 +4,9 @@ description: 一般的なコンテンツから具体的なコンテンツまで�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 3%
 ---
 
@@ -36,7 +36,7 @@ Adobe Content Analyticsのデータがどのように構造化されているか
 
 1. Coworkerにログインします。
 
-1. **[!UICONTROL 新しいチャット]**&#x200B;を選択します。
+1. Select **[!UICONTROL 新しいチャット]**。
 
 1. テキストフィールドで、コンテンツについて質問します。 次に例を示します。
 
@@ -121,7 +121,7 @@ Content Analyticsでは、アセットとエクスペリエンスの2種類の�
 * 分析する指標と日付範囲（収益の前四半期など）に名前を付けます。
 * 比較するセグメント、オーディエンス、チャネルを指定します。
 * コンテンツが効果的に機能する理由を把握するには、個々のファイルではなく、画像、テーマ、メッセージなどのコンテンツ属性について確認します。
-* 同じデータビューを分析する場合は、Coworker Chat メモリに好みのデータビューを追加します。 「[&#x200B; メモリでのデータビューまたはレポートスイートの環境設定の追加](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)」を参照してください。
+* デフォルトのデータビューを記憶するように、明示的にCoworker Chatに依頼します。 [&#x200B; レポートの既定値の保存](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)を参照してください。
 
 ## 次の手順
 

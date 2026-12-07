@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 4%
 ---
 # 同僚とのチャットを始める {#ui-guide}
@@ -107,7 +107,7 @@ Coworkerのホームページでは、Coworker Chatがサンドボックスで�
 1. [同僚](#sign-in)を開きます。
 1. 次のいずれかを実行します。
 
-   * **[!UICONTROL 自分に対して提案]**&#x200B;の下にあるプロンプトを選択します。 Coworker Chatは入力ボックスに入力ボックスを追加し、編集できるようにします。
+   * **[!UICONTROL 候補]**&#x200B;の下にあるプロンプトをSelectに表示します。 Coworker Chatは入力ボックスに入力ボックスを追加し、編集できるようにします。
    * 自分のリクエストを「**[!UICONTROL 同僚に質問]**」ボックスに入力します。
 
 1. （オプション）コンテキストを追加したり、同僚のチャットがどのように応答するかを選択したり、メッセージを指示したりします。 「[&#x200B; コンテキストを追加して応答スタイルを選択](#input-options)」を参照してください。
@@ -264,10 +264,12 @@ Server a integrationは、Coworker Chatを、Adobe Journey Optimizer、Adobe Cam
 
 ### メモリを管理
 
-メモリにより、同僚のチャットは会話の全体でユーザーの好みを記憶できるため、応答は時間の経過とともに関連性を維持します。 「**[!UICONTROL メモリ]**」タブを使用して、保持する内容を制御します。
+Coworker Chatに、サポートされているプロフェッショナルな環境設定とデフォルトの作業を記憶するように明示的に依頼します。 同僚は、後の会話で関連する場合、保存された環境設定を自動的に適用します。
 
-1. カスタマイズ ページの&#x200B;**[!UICONTROL メモリ]**&#x200B;をクリックします。
-1. **[!UICONTROL メモリを有効にする]**&#x200B;をオンにします。 セッション間でCoworker Chatが記憶されないようにするには、これをオフにします。
-1. **[!UICONTROL 保存された環境設定]**&#x200B;で、共同作業者チャットが保存した内容を確認します。 各エントリを編集、削除または検査したり、カテゴリ別にエントリをフィルタリングしたりできます。
-1. **[!UICONTROL 保存済みメモリ履歴]**&#x200B;を使用して、メモリの変更のタイムラインを表示します。
+**[!UICONTROL カスタマイズ]** > **[!UICONTROL メモリ]**&#x200B;に移動して、保存されたメモリを表示したり、削除したり、ユーザーレベルでメモリを無効にしたりします。
 
+環境設定を編集するには、同僚のチャットを使用して、チャットで環境設定を更新するように依頼します。
+
+サポートされている例とスコープの境界については、「[同僚のメモリ &#x200B;](/help/customizations/memory/what-is-memory.md)」を参照してください。
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
