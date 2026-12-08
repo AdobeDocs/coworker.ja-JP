@@ -19,19 +19,19 @@ Adobe CX Enterprise Coworkerの新機能とアップデートについて説明�
 
 | 機能 | 説明 |
 | --- | --- |
-| グローバル対応 | ローカライズされた製品体験の利用、サポートされている言語での同僚との会話、テキストやリッチテキストの翻訳が可能です。 インターフェイスと会話言語には、英語、スペイン語、フランス語、ドイツ語、イタリア語、ブラジルポルトガル語、簡体字中国語、繁体字中国語、日本語、韓国語が含まれます。 コンテンツローカライゼーションスキルは、[ サポートされている翻訳言語](/help/global-readiness.md#supported-translation-languages)にリストされている21の言語をサポートしています。 翻訳前に、共同作業者がサポートされている翻訳ペアを確認します。 アクセスの詳細については、[言語の可用性](/help/global-readiness.md#language-availability)を確認してください。 [ グローバル対応](/help/global-readiness.md)の詳細をご覧ください。 |
+| グローバル対応 | ローカライズされた製品体験の利用、サポートされている言語での同僚との会話、テキストやリッチテキストの翻訳が可能です。 インターフェイスと会話言語には、英語、スペイン語、フランス語、ドイツ語、イタリア語、ブラジルポルトガル語、簡体字中国語、繁体字中国語、日本語、韓国語が含まれます。 コンテンツローカライゼーションスキルは、[&#x200B; サポートされている翻訳言語](/help/global-readiness.md#supported-translation-languages)にリストされている21の言語をサポートしています。 翻訳前に、共同作業者がサポートされている翻訳ペアを確認します。 アクセスの詳細については、[言語の可用性](/help/global-readiness.md#language-availability)を確認してください。 [&#x200B; グローバル対応](/help/global-readiness.md)の詳細をご覧ください。 |
 
 ## 同僚のリリースノート {#coworker-release-notes}
 
 その他のリリースカバレッジについては、使用するエクスペリエンスに一致するノートを選択してください。
 
-* [CX Enterprise Coworker リリースノート ](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker):Experience Platform リリースノートに記載されている、Coworker Chatの機能強化と修正。
-* [[!UICONTROL Coworker for teams] リリースノート ](../coworker-for-teams/release-notes.md):Coworker for teamsの機能強化と修正。 リリースは継続的に配信されます。
+* [CX Enterprise Coworker リリースノート &#x200B;](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker):Experience Platform リリースノートに記載されている、Coworker Chatの機能強化と修正。
+* [[!UICONTROL Coworker for teams] リリースノート &#x200B;](../coworker-for-teams/release-notes.md):Coworker for teamsの機能強化と修正。 リリースは継続的に配信されます。
 
 ## CX Enterprise の主要なリリースノート {#cx-enterprise-release-notes}
 
-* [CX Enterprise Central リリースノート ](https://experienceleague.adobe.com/ja/docs/release-notes/experience-cloud/current):Adobe CX Enterprise アプリケーションおよびサービスの最新のリリースノート。
+* [CX Enterprise Central リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/release-notes/experience-cloud/current):Adobe CX Enterprise アプリケーションおよびサービスの最新のリリースノート。
 
 ## このトピックの詳細ヘルプ {#more-help}
 
-* 新しい記事やビデオを見つけるには、[ ドキュメントの更新](./documentation-updates.md)を参照してください。
+* 新しい記事やビデオを見つけるには、[&#x200B; ドキュメントの更新](./documentation-updates.md)を参照してください。
