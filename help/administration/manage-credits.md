@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
 workflow-type: tm+mt
-source-wordcount: '1131'
+source-wordcount: '1321'
 ht-degree: 0%
 ---
 <!--
@@ -57,40 +57,62 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 ## クレジット管理を開く {#open-credit-management}
 
-1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン &#x200B;](/help/chat/ui-guide.md#sign-in)」を参照してください。
+1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン ](/help/chat/ui-guide.md#sign-in)」を参照してください。
 1. プロファイルメニューを開き、**[!UICONTROL 管理者設定]**&#x200B;を選択します。
 1. Select **[!UICONTROL クレジット]**。
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   **[!UICONTROL クレジット]** ページが開き、2つのタブが表示されます：**[!UICONTROL 概要]**&#x200B;と&#x200B;**[!UICONTROL クレジット使用状況]**。
 
-<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## クレジット使用状況の表示 {#view-credit-usage}
 
 使用状況ビューを使用して、組織および各ユーザーの使用状況を監視します。 使用状況データは4時間以内に更新されるため、最近のアクティビティがまだ表示されない場合があります。
 
-1. オープンなクレジット管理： 手順については、「[&#x200B; クレジット管理を開く](#open-credit-management)」を参照してください。
-1. 組織の概要を確認します。次に示します。
+1. [ クレジット管理を開く](#open-credit-management)。
 
-   * **[!UICONTROL ライセンス済み]:**&#x200B;契約に含まれるクレジット。
-   * **[!UICONTROL 使用済み]:**&#x200B;組織が使用した同僚のクレジット。
-   * **[!UICONTROL 使用可能]:**&#x200B;残っているクレジット（ライセンス済みマイナス消費）。
-   * **[!UICONTROL 使用状況%]:**&#x200B;使用したライセンス済みクレジットの割合。
-   * **契約期間：**&#x200B;契約の開始日と終了日。
+   ![契約の使用状況、選択した期間の使用状況、使用状況チャートを表示するクレジット ページ。](./assets/credits-overview.png)
+
+1. 「**[!UICONTROL 概要]**」タブをSelectします。
+1. Selectは、最初のドロップダウンメニューの期間タイプ（例：**[!UICONTROL 月]**）です。
+1. 矢印または2番目のドロップダウンメニューを使用してピリオドをSelectします。
+
+   日付はすべてUTCです。 このページには、データが実行される日付が表示されます。
+
+1. **[!UICONTROL 契約の使用状況]**&#x200B;を確認します。契約期間全体の使用状況が表示されます。
+
+   * 進捗バーには、合計契約クレジットのうち使用されたクレジットが表示されます。例えば、使用された40,000 クレジットのうち3,297 クレジット（8%）と残りのクレジットが表示されます。
+   * ステータスインジケーターは、制限の範囲内にあるかどうかを示します（例：**[!UICONTROL 制限の範囲内]**）。
+   * データソース （**[!UICONTROL ライセンス使用状況]**）と最終更新日時がプログレスバーの下に表示されます。
+
+1. 選択した期間の概要カードを確認します。
+
+   * **[!UICONTROL 契約クレジット]**&#x200B;には、契約に含まれるクレジットと、契約期間の開始日と終了日が表示されます。
+   * **[!UICONTROL 使用済み]**&#x200B;には、選択した期間に使用されたクレジットが表示され、前期間と比較されます。
+   * **[!UICONTROL 残り]**&#x200B;には、選択した期間の1日当たりの平均使用量を含む、契約に残っているクレジットが表示されます。
 
    使用済みクレジットは、ライセンス開始日の記念日にリセットされます。 未使用のクレジットは引き継ぎません。
 
-   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+1. 利用状況チャートを確認しましょう。
 
-1. クレジット使用状況の推移を確認できます。 月次ビューと累積ビューを切り替え、期間3、6、12か月、またはカスタム範囲を選択します。 累積ビューにはライセンス済みクレジット行が表示されるので、契約が順調に進んでいるかどうかを確認できます。
+   * **[!UICONTROL 累積使用状況]**&#x200B;は、選択した期間に使用されたクレジットの実行合計を示します。
+   * **[!UICONTROL 1日の利用状況]**&#x200B;には、選択した期間に毎日利用されたクレジットが表示されます。 点線は、1日の平均を示します。
+   * **[!UICONTROL 月間合計]**&#x200B;には、契約期間の各月に使用されたクレジットが表示されます。 Selectは1か月で見る。 契約期間が最初の月を通して始まる場合、最初の月は月の一部しかカバーできません。
 
-   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. ユーザーのテーブルを確認して、各ユーザーが今月使用したクレジット数、制限、使用された制限の割合を確認します。 テーブルを検索、並べ替え、フィルタリングし、CSV ファイルとして書き出すことができます。 この表は、データが最後に更新された日付を示しています。
+1. 「**[!UICONTROL クレジット使用状況]**」タブにSelectを追加します。
+1. ユーザーのテーブルを確認します。
 
-   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+   この表は、各ユーザーが今月使用したクレジット数、その制限、および使用された制限の割合を示しています。 テーブルを検索、並べ替え、フィルタリングし、CSV ファイルとして書き出すことができます。 この表は、データが最後に更新された日付を示しています。
+
+   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+制限設定に移動するには、「**[!UICONTROL 概要]**」タブで「**[!UICONTROL 制限を管理]**」を選択します。
+
+<!-- FLAG: Confirm where Manage limits leads. -->
 
 >[!NOTE]
 >
@@ -100,15 +122,19 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 毎月のクレジット制限を設定し、各ユーザーが支払えるクレジット数を制御できます。 1人のユーザー、ユーザーの選択範囲、またはリストされている全員に対して制限を設定できます。 契約期間に関係なく、各暦月（UTC）の開始時にリセットされる制限があります。
 
-1. オープンなクレジット管理： 手順については、「[&#x200B; クレジット管理を開く](#open-credit-management)」を参照してください。
+1. オープンなクレジット管理： 手順については、「[ クレジット管理を開く](#open-credit-management)」を参照してください。
 1. ユーザーのリストを開きます。
 
    このリストには、Coworkerにアクセスできるユーザーと技術（サービス）アカウントが含まれます。 Coworkerからブロックされているユーザーは、資格がなく、クレジットを受け取りません。
 
    <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-1. Select 1人以上のユーザー。 組織にユーザーが多い場合は、検索またはフィルターを使用してユーザーを見つけます。
-1. Select **[!UICONTROL 制限]**&#x200B;を設定し、次のいずれかのオプションを選択します。
+1. Select 1人以上のユーザー。
+
+   組織にユーザーが多い場合は、検索またはフィルターを使用してユーザーを見つけます。
+
+1. Select **[!UICONTROL 制限を設定]**。
+1. 次のいずれかのオプションを選択します。
 
    * **[!UICONTROL 推奨される制限]:**&#x200B;共同作業者は、各ユーザーの月間制限を計算します。 詳しくは、[提案された制限の計算方法](#suggested-limit)を参照してください。
    * **[!UICONTROL カスタム制限]:**&#x200B;選択したユーザーが毎月使用できるクレジット数を入力します。 例えば、「100」と入力すると、選択した50人のユーザーを1か月あたり100 クレジットに制限できます。 0を入力すると、ユーザーはCoworkerを開きますが、送信プロンプトの送信をブロックできます。
@@ -119,7 +145,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 1. 選択範囲の概要を確認します。
 1. 「**[!UICONTROL 適用]**」を選択します。
 
-   ユーザーリストには、選択した各ユーザーの月間制限が表示されます。 新規ユーザーには、最初に使用するユーザーからデフォルトの制限が適用されます（設定した場合）。
+   ユーザーリストに、選択した各ユーザーの月間制限が表示されるようになりました。 新規ユーザーには、最初に使用するユーザーからデフォルトの制限が適用されます（設定した場合）。
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
