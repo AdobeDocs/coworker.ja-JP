@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
+source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
 workflow-type: tm+mt
-source-wordcount: '1321'
+source-wordcount: '1462'
 ht-degree: 0%
 ---
 <!--
@@ -57,7 +57,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 ## クレジット管理を開く {#open-credit-management}
 
-1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン &#x200B;](/help/chat/ui-guide.md#sign-in)」を参照してください。
+1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン ](/help/chat/ui-guide.md#sign-in)」を参照してください。
 1. プロファイルメニューを開き、**[!UICONTROL 管理者設定]**&#x200B;を選択します。
 1. Select **[!UICONTROL クレジット]**。
 
@@ -69,11 +69,11 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 使用状況ビューを使用して、組織および各ユーザーの使用状況を監視します。 使用状況データは4時間以内に更新されるため、最近のアクティビティがまだ表示されない場合があります。
 
-1. [&#x200B; クレジット管理を開く](#open-credit-management)。
+1. [ クレジット管理を開く](#open-credit-management)。
 
    ![契約の使用状況、選択した期間の使用状況、使用状況チャートを表示するクレジット ページ。](./assets/credits-overview.png)
 
-1. 「**[!UICONTROL 概要]**」タブをSelectします。
+1. **[!UICONTROL 概要]**&#x200B;をクリックします。
 1. Selectは、最初のドロップダウンメニューの期間タイプ（例：**[!UICONTROL 月]**）です。
 1. 矢印または2番目のドロップダウンメニューを使用してピリオドをSelectします。
 
@@ -101,12 +101,20 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
    <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. 「**[!UICONTROL クレジット使用状況]**」タブにSelectを追加します。
+1. 「**[!UICONTROL クレジット使用状況]**」をクリックします。
 1. ユーザーのテーブルを確認します。
 
-   この表は、各ユーザーが今月使用したクレジット数、その制限、および使用された制限の割合を示しています。 テーブルを検索、並べ替え、フィルタリングし、CSV ファイルとして書き出すことができます。 この表は、データが最後に更新された日付を示しています。
+   このページには、使用状況がリセットされた日付と、制限が最後に更新された日時が表示されます。 テーブルには次の列があります。
 
-   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
+   * **[!UICONTROL ユーザー]**&#x200B;には、各ユーザーの名前と電子メールアドレスが表示されます。 列の見出しをクリックして、表を並べ替えます。
+   * 今月&#x200B;**[!UICONTROL クレジット]**&#x200B;には、ユーザーが今月使用したクレジットが表示されます。
+   * **[!UICONTROL 月間制限]**&#x200B;はユーザーの制限を示します。ユーザーが免除されている場合は&#x200B;**[!UICONTROL 制限なし]**。
+   * 制限&#x200B;]**の**[!UICONTROL %は、ユーザーが使用した制限の割合を示し、進行状況バーが表示されます。
+   * **[!UICONTROL ステータス]**&#x200B;は、ユーザーが&#x200B;**[!UICONTROL アクティブ]**、**[!UICONTROL 非アクティブ]**、または上限（**[!UICONTROL 上限]**）に達したかどうかを示します。
+
+   テーブルの上のカウンターは、ユーザー数を示します。例えば、126人中50人です。 ユーザーを検索するには、**[!UICONTROL 検索]**&#x200B;に名前または電子メールアドレスを入力します。
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
@@ -120,20 +128,25 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 ## 月次クレジット制限の設定 {#set-credit-limits}
 
-毎月のクレジット制限を設定し、各ユーザーが支払えるクレジット数を制御できます。 1人のユーザー、ユーザーの選択範囲、またはリストされている全員に対して制限を設定できます。 契約期間に関係なく、各暦月（UTC）の開始時にリセットされる制限があります。
+毎月のクレジット制限を設定し、各ユーザーが支払えるクレジット数を制御できます。 1人のユーザー、選択したユーザー、またはすべてのユーザーに対して制限を設定できます。 契約期間に関係なく、各暦月（UTC）の開始時にリセットされる制限があります。 「**[!UICONTROL クレジット使用状況]**」タブには、次のリセットの日付が表示されます。
 
-1. オープンなクレジット管理： 手順については、「[&#x200B; クレジット管理を開く](#open-credit-management)」を参照してください。
-1. ユーザーのリストを開きます。
+1. [ クレジット管理を開く](#open-credit-management)。
+1. 「**[!UICONTROL クレジット使用状況]**」をクリックします。
 
-   このリストには、Coworkerにアクセスできるユーザーと技術（サービス）アカウントが含まれます。 Coworkerからブロックされているユーザーは、資格がなく、クレジットを受け取りません。
+   ![月間制限と「すべてのユーザーの制限を設定」ボタンを含むユーザーのテーブルを表示するクレジット使用状況タブ。](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   この表には、Coworkerにアクセスできるユーザーとテクニカル（サービス）アカウントが一覧表示されます。 Coworkerからブロックされているユーザーは、資格がなく、クレジットを受け取りません。
 
-1. Select 1人以上のユーザー。
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-   組織にユーザーが多い場合は、検索またはフィルターを使用してユーザーを見つけます。
+1. 制限を設定するSelectのユーザー。
 
-1. Select **[!UICONTROL 制限を設定]**。
+   * 1人のユーザーを選択するには、そのユーザーの行にある編集アイコンをクリックします。
+   * 複数のユーザーを選択するには、各ユーザーの横にあるチェックボックスを選択し、**[!UICONTROL 制限を設定]**&#x200B;をクリックします。 ユーザーを検索するには、**[!UICONTROL 検索]**&#x200B;に名前または電子メールアドレスを入力します。
+   * すべてのユーザーを選択するには、**[!UICONTROL すべてのユーザーの制限を設定]**&#x200B;をクリックします。
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
 1. 次のいずれかのオプションを選択します。
 
    * **[!UICONTROL 推奨される制限]:**&#x200B;共同作業者は、各ユーザーの月間制限を計算します。 詳しくは、[提案された制限の計算方法](#suggested-limit)を参照してください。
