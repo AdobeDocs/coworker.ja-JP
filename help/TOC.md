@@ -6,15 +6,16 @@ description: CX EnterpriseのAI ツールについてご確認ください。 CX
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
+source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '420'
 ht-degree: 21%
 ---
 
 # CX Enterprise Coworker {#content}
 
 - [同僚ガイド](home.md)
+- [グローバル対応](/help/global-readiness.md)
 - [Adobe CX Enterprise CoworkerのAI基盤](/help/ai-platforms.md)
 - 管理 {#administration}
   - [同僚のアクセス制御](./administration/access-control.md)
