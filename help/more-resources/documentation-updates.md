@@ -4,14 +4,20 @@ description: CX Enterprise Coworker ドキュメントの新しい更新され�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c29ae8ac2b69dd3d5e52529875a9224cb697ebee
+source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '579'
 ht-degree: 1%
 ---
 # ドキュメントの更新 {#documentation-updates}
 
 このページを使用して、CX Enterprise Coworker ドキュメントの新しい実質的に更新されたコンテンツを見つけます。 更新は月別に表示され、最新の最初の更新が表示されます。 Coworker for teamsの製品の変更については、[Coworker for teams リリースノート &#x200B;](../coworker-for-teams/release-notes.md)を参照してください。
+
+## 2026年12月 {#dec-2026}
+
+**2026年12月8日**
+
+* 更新：[同僚チャットワークフロー](../chat/use-cases/workflows.md)。 Journey Optimizer Orchestrated Campaignという名前の「オーケストレーション済みキャンペーン」セクションには、オーケストレーション済みキャンペーンリスト、オーケストレーション済みCampaign Get、およびオーケストレーション済みCampaign ワークフローレンダラースキルに代わる、オーケストレーション済みキャンペーンワークフロースキルが一覧表示されます。
 
 ## 2026年11月 {#nov-2026}
 
