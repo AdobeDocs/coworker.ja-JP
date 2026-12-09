@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -57,9 +57,9 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 ## クレジット管理を開く {#open-credit-management}
 
-1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン &#x200B;](/help/chat/ui-guide.md#sign-in)」を参照してください。
-1. プロファイルメニューを開き、**[!UICONTROL 管理者設定]**&#x200B;を選択します。
-1. Select **[!UICONTROL クレジット]**。
+1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン ](/help/chat/ui-guide.md#sign-in)」を参照してください。
+1. プロファイルメニューを開き、**[!UICONTROL 管理者設定]**&#x200B;をクリックします。
+1. 「**[!UICONTROL クレジット]**」をクリックします。
 
    **[!UICONTROL クレジット]** ページが開き、2つのタブが表示されます：**[!UICONTROL 概要]**&#x200B;と&#x200B;**[!UICONTROL クレジット使用状況]**。
 
@@ -69,7 +69,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 使用状況ビューを使用して、組織および各ユーザーの使用状況を監視します。 使用状況データは4時間以内に更新されるため、最近のアクティビティがまだ表示されない場合があります。
 
-1. [&#x200B; クレジット管理を開く](#open-credit-management)。
+1. [ クレジット管理を開く](#open-credit-management)。
 
    ![契約の使用状況、選択した期間の使用状況、使用状況チャートを表示するクレジット ページ。](./assets/credits-overview.png)
 
@@ -109,7 +109,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
    * **[!UICONTROL ユーザー]**&#x200B;には、各ユーザーの名前と電子メールアドレスが表示されます。 列の見出しをクリックして、表を並べ替えます。
    * 今月&#x200B;**[!UICONTROL クレジット]**&#x200B;には、ユーザーが今月使用したクレジットが表示されます。
    * **[!UICONTROL 月間制限]**&#x200B;はユーザーの制限を示します。ユーザーが免除されている場合は&#x200B;**[!UICONTROL 制限なし]**。
-   * 制限&#x200B;**の**%は、ユーザーが使用した制限の割合を示し、進行状況バーが表示されます。
+   * 制限&#x200B;]**の**[!UICONTROL %は、ユーザーが使用した制限の割合を示し、進行状況バーが表示されます。
    * **[!UICONTROL ステータス]**&#x200B;は、ユーザーが&#x200B;**[!UICONTROL アクティブ]**、**[!UICONTROL 非アクティブ]**、または上限（**[!UICONTROL 上限]**）に達したかどうかを示します。
 
    テーブルの上のカウンターは、ユーザー数を示します。例えば、126人中50人です。 ユーザーを検索するには、**[!UICONTROL 検索]**&#x200B;に名前または電子メールアドレスを入力します。
@@ -118,7 +118,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-制限設定に移動するには、「**[!UICONTROL 概要]**」タブで「**[!UICONTROL 制限を管理]**」を選択します。
+制限設定に移動するには、「**[!UICONTROL 概要]**」タブの「**[!UICONTROL 制限を管理]**」をクリックします。
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -130,7 +130,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 毎月のクレジット制限を設定し、各ユーザーが支払えるクレジット数を制御できます。 1人のユーザー、選択したユーザー、またはすべてのユーザーに対して制限を設定できます。 契約期間に関係なく、各暦月（UTC）の開始時にリセットされる制限があります。 「**[!UICONTROL クレジット使用状況]**」タブには、次のリセットの日付が表示されます。
 
-1. [&#x200B; クレジット管理を開く](#open-credit-management)。
+1. [ クレジット管理を開く](#open-credit-management)。
 1. 「**[!UICONTROL クレジット使用状況]**」をクリックします。
 
    ![月間制限と「すべてのユーザーの制限を設定」ボタンを含むユーザーのテーブルを表示するクレジット使用状況タブ。](./assets/credit-usage.png)
@@ -156,7 +156,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. 選択範囲の概要を確認します。
-1. 「**[!UICONTROL 適用]**」を選択します。
+1. 「**[!UICONTROL 適用]**」をクリックします。
 
    ユーザーリストに、選択した各ユーザーの月間制限が表示されるようになりました。 新規ユーザーには、最初に使用するユーザーからデフォルトの制限が適用されます（設定した場合）。
 
