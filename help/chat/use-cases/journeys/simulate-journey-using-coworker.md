@@ -20,9 +20,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '133'
+source-wordcount: '130'
 ht-degree: 1%
 ---
 
@@ -30,10 +30,10 @@ ht-degree: 1%
 
 Adobe WorkfrontのCoworkerを使用して、自動生成されたテストプロファイルとイベントでAdobe Journey Optimizerジャーニーをシミュレートできます。 このビデオでは、公開前にジャーニーパスをテストし、プルーフメッセージを受け取り、パスカバレッジとシミュレーション結果を確認する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507032?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507004?learn=on)
 
 ## 関連トピック
 
-- [Coworker for Journey: ジャーニーシミュレーション &#x200B;](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-simulation){target="_blank"}。重要なユースケースと、Coworkerによるジャーニーのシミュレーションに関する制限があります。
-- [Journey Optimizerの共同作業スキルの概要であるJourney Optimizer](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}の共同作業スキル。
+- [Coworker for Journey: ジャーニーシミュレーション ](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-simulation){target="_blank"}。重要なユースケースと、Coworkerによるジャーニーのシミュレーションに関する制限があります。
+- [Journey Optimizerの共同作業スキルの概要であるJourney Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}の共同作業スキル。
 - [その他の同僚チャットワークフロー](../workflows.md#journeys)

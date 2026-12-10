@@ -4,20 +4,21 @@ description: CX Enterprise Coworker ドキュメントの新しい更新され�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: dfe180fcee00a2c8deede0ea2fcc4401f0e339be
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '638'
 ht-degree: 0%
 ---
 # ドキュメントの更新 {#documentation-updates}
 
-このページを使用して、CX Enterprise Coworker ドキュメントの新しい実質的に更新されたコンテンツを見つけます。 更新は月別に表示され、最新の最初の更新が表示されます。 Coworker for teamsの製品の変更については、[Coworker for teams リリースノート &#x200B;](../coworker-for-teams/release-notes.md)を参照してください。
+このページを使用して、CX Enterprise Coworker ドキュメントの新しい実質的に更新されたコンテンツを見つけます。 更新は月別に表示され、最新の最初の更新が表示されます。 Coworker for teamsの製品の変更については、[Coworker for teams リリースノート ](../coworker-for-teams/release-notes.md)を参照してください。
 
 ## 2026年12月 {#dec-2026}
 
 **2026年12月10日**
 
 * 新規：[同僚](../administration/manage-credits.md)のクレジットを管理します。 管理者は、組織とユーザーのクレジットの使用状況を表示したり、月単位のクレジット制限を設定したり、制限に達した場合のアラートや履行を把握したりできます。
+* 更新：[同僚チャットワークフロー](../chat/use-cases/workflows.md)。 Journey Optimizer Campaignsと命名されたJourney Optimizer Orchestrated Campaigns セクションには、アクションとAPI トリガーのキャンペーンを作成および管理するためのCampaign Manage スキルも一覧表示されます。
 
 **2026年12月8日**
 
@@ -41,7 +42,7 @@ ht-degree: 0%
 
 **2026年11月11日**
 
-* 新規：[&#x200B; アイデアからアクティベーション可能なオーディエンスへ](../chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
+* 新規：[ アイデアからアクティベーション可能なオーディエンスへ](../chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
 
 **2026年11月10日**
 
@@ -50,11 +51,11 @@ ht-degree: 0%
 
 **2026年11月4日**
 
-* 更新：[&#x200B; コンテンツに関する質問](../chat/use-cases/data-insights/ask-content-questions.md)です。 `analyze-content` スキルを使用したコンテンツ分析が一般公開されました。
+* 更新：[ コンテンツに関する質問](../chat/use-cases/data-insights/ask-content-questions.md)です。 `analyze-content` スキルを使用したコンテンツ分析が一般公開されました。
 
 **2026年11月3日**
 
-* 新規：[同僚を使用したジャーニーのシミュレーション &#x200B;](../chat/use-cases/journeys/simulate-journey-using-coworker.md)
+* 新規：[同僚を使用したジャーニーのシミュレーション ](../chat/use-cases/journeys/simulate-journey-using-coworker.md)
 
 **2026年11月2日**
 
@@ -85,13 +86,13 @@ ht-degree: 0%
 
 **2026年10月16日**
 
-* 新規：[&#x200B; クロスチャネルジャーニーの作成、シミュレーション、分析](../chat/use-cases/journeys/create-simulate-and-analyze-a-cross-channel-journey-with-cx-enterprise-coworker.md)
+* 新規：[ クロスチャネルジャーニーの作成、シミュレーション、分析](../chat/use-cases/journeys/create-simulate-and-analyze-a-cross-channel-journey-with-cx-enterprise-coworker.md)
 * 新規：[ジャーニー分析の概要](../chat/use-cases/data-insights/journey-analysis.md)
-* 新規：[&#x200B; オーディエンスとセグメント分析の概要](../chat/use-cases/data-insights/audience-and-segment-analysis.md)
-* 新規：[&#x200B; ビジネスパフォーマンスの概要](../chat/use-cases/data-insights/business-performance.md)
-* 新規：[&#x200B; コンテンツパフォーマンスの概要](../chat/use-cases/data-insights/content-performance.md)
-* 新規：[&#x200B; マーケティング測定とアトリビューションの概要](../chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
-* 新規：[&#x200B; インテリジェントな実装と管理の概要](../chat/use-cases/data-insights/data-governance-and-validation.md)
+* 新規：[ オーディエンスとセグメント分析の概要](../chat/use-cases/data-insights/audience-and-segment-analysis.md)
+* 新規：[ ビジネスパフォーマンスの概要](../chat/use-cases/data-insights/business-performance.md)
+* 新規：[ コンテンツパフォーマンスの概要](../chat/use-cases/data-insights/content-performance.md)
+* 新規：[ マーケティング測定とアトリビューションの概要](../chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
+* 新規：[ インテリジェントな実装と管理の概要](../chat/use-cases/data-insights/data-governance-and-validation.md)
 
 **2026年10月14日**
 
@@ -103,5 +104,5 @@ ht-degree: 0%
 
 **2026年10月7日**
 
-* 新規：[AEM Assetsでのブランドのオンボーディング &#x200B;](../chat/use-cases/brand-visibility/onboard-aem-assets.md)
-* 新規：[&#x200B; プラグインとマーケットプレイスの管理](../customizations/plugins/manage-plugins-for-your-org.md)
+* 新規：[AEM Assetsでのブランドのオンボーディング ](../chat/use-cases/brand-visibility/onboard-aem-assets.md)
+* 新規：[ プラグインとマーケットプレイスの管理](../customizations/plugins/manage-plugins-for-your-org.md)
