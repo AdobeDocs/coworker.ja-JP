@@ -17,7 +17,7 @@ ht-degree: 1%
 
 次を持っていることを確認します。
 
-* アクティブなAdobe CX Enterprise Coworker グループ版アカウント（[まだお持ちでない場合は、ここでサインアップ ](https://coworker-campaigns.experience.adobe.com/){target="_blank"}）。
+* アクティブなAdobe CX Enterprise Coworker グループ版アカウント（[まだお持ちでない場合は、ここでサインアップ &#x200B;](https://coworker-campaigns.experience.adobe.com/){target="_blank"}）。
 
 * ブランドが&#x200B;**コンテキスト** > **ブランド**&#x200B;の下に追加されました。
 
@@ -150,7 +150,7 @@ Adobe Expressを使用して、Coworker for teamsで画像を編集します。 
 
 ![](./assets/create-an-email-campaign-9.png)
 
-**ライセンスを持つユーザー**: Adobe Express Web エディターに完全にアクセスできるため、アセットの設定を調整したり、Fireflyでコンテンツを生成したり、テキストを追加したり、その他のカスタマイズを適用したりすることができます。 詳しくは、[Adobe Express ドキュメント ](https://helpx.adobe.com/jp/express/web.html)を参照してください。
+**ライセンスを持つユーザー**: Adobe Express Web エディターに完全にアクセスできるため、アセットの設定を調整したり、Fireflyでコンテンツを生成したり、テキストを追加したり、その他のカスタマイズを適用したりすることができます。 詳しくは、[Adobe Express ドキュメント &#x200B;](https://helpx.adobe.com/jp/express/web.html)を参照してください。
 
 **ライセンスのないユーザー**：次のいずれかのツールを使用できます。
 
@@ -171,7 +171,7 @@ Adobe Expressを使用して、Coworker for teamsで画像を編集します。 
 
 ## ステップ 6：キャンペーンの開始
 
-これで、[ キャンペーンを開始する準備が整いました](/help/coworker-for-teams/launch-manage-campaign.md#launch-a-campaign)。
+これで、[&#x200B; キャンペーンを開始する準備が整いました](/help/coworker-for-teams/launch-manage-campaign.md#launch-a-campaign)。
 
 ## よくある質問
 
