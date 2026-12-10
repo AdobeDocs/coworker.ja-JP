@@ -4,9 +4,9 @@ title: メールキャンペーンの作成
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
+source-git-commit: 2ceb60f43620f379feed75325d9b61ef2aa3aa31
 workflow-type: tm+mt
-source-wordcount: '1169'
+source-wordcount: '1168'
 ht-degree: 1%
 ---
 # メールキャンペーンの作成 {#create-an-email-campaign}
@@ -17,7 +17,7 @@ ht-degree: 1%
 
 次を持っていることを確認します。
 
-* アクティブなAdobe CX Enterprise Coworker グループ版アカウント（[まだお持ちでない場合は、ここでサインアップ &#x200B;](https://coworker-campaigns.experience.adobe.com/){target="_blank"}）。
+* アクティブなAdobe CX Enterprise Coworker グループ版アカウント（[まだお持ちでない場合は、ここでサインアップ ](https://coworker-campaigns.experience.adobe.com/){target="_blank"}）。
 
 * ブランドが&#x200B;**コンテキスト** > **ブランド**&#x200B;の下に追加されました。
 
@@ -122,27 +122,37 @@ _使用するタイミング：必要な情報が分かっているかもしれ�
 
 **デスクトップとモバイルの表示**
 
-モバイルまたはデスクトップのアイコンをSelectで表示し、各フォーマットで電子メールがどのように表示されるかを確認したり、必要に応じて変更を加えたりできます。
+モバイルまたはデスクトップのアイコンをSelectで表示し、各フォーマットでメールがどのように表示されるかを確認したり、必要に応じて変更を加えたりできます。
+
+![](./assets/create-an-email-campaign-5.png)
 
 **バージョン履歴**
 
 バージョン履歴アイコンをクリックして以前のバージョンの電子メールをすべて確認し、必要に応じて元のバージョンに戻します。
 
+![](./assets/create-an-email-campaign-6.png)
+
 **画像とテキストを生成**
 
 画像またはテキストの本文をSelectし、AI アイコンをクリックしてコンテンツを生成または再生成します。
 
-画像：画像を作成または編集するためのプロンプトを入力します。
+**画像**：画像を作成または編集するためのプロンプトを入力します。
 
-テキスト：テキストを短くする、トーンを更新する、または完全に書き換える。 カスタム命令を入力することもできます。
+![](./assets/create-an-email-campaign-7.png)
+
+**テキスト**: テキストを短くする、トーンを更新する、または完全に書き換える。 カスタム命令を入力することもできます。
+
+![](./assets/create-an-email-campaign-8.png)
 
 **Adobe Expressで画像を編集**
 
 Adobe Expressを使用して、Coworker for teamsで画像を編集します。 ライセンスの有無にかかわらず使用できます。
 
-ライセンスを持つユーザー：Adobe Express Web エディターへの完全なアクセス権があり、アセット設定の調整、Fireflyを使用したコンテンツの生成、テキストの追加、その他のカスタマイズの適用が可能です。 詳しくは、[Adobe Express ドキュメント &#x200B;](https://helpx.adobe.com/jp/express/web.html)を参照してください。
+![](./assets/create-an-email-campaign-9.png)
 
-ライセンスのないユーザー：次のいずれかのツールを使用できます。
+**ライセンスを持つユーザー**: Adobe Express Web エディターに完全にアクセスできるため、アセットの設定を調整したり、Fireflyでコンテンツを生成したり、テキストを追加したり、その他のカスタマイズを適用したりすることができます。 詳しくは、[Adobe Express ドキュメント ](https://helpx.adobe.com/jp/express/web.html)を参照してください。
+
+**ライセンスのないユーザー**：次のいずれかのツールを使用できます。
 
 * 画像のサイズ変更
 * 背景の削除
@@ -157,11 +167,11 @@ Adobe Expressを使用して、Coworker for teamsで画像を編集します。 
 >
 >現時点では、テストメールは自分にしか送信できず、一度にひとつしか送信できません。
 
-![](./assets/create-an-email-campaign-5.png)
+![](./assets/create-an-email-campaign-10.png)
 
 ## ステップ 6：キャンペーンの開始
 
-これで、[&#x200B; キャンペーンを開始する準備が整いました](/help/coworker-for-teams/launch-manage-campaign.md#launch-a-campaign)。
+これで、[ キャンペーンを開始する準備が整いました](/help/coworker-for-teams/launch-manage-campaign.md#launch-a-campaign)。
 
 ## よくある質問
 
