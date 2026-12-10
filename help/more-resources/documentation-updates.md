@@ -4,16 +4,20 @@ description: CX Enterprise Coworker ドキュメントの新しい更新され�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 1%
+source-wordcount: '608'
+ht-degree: 0%
 ---
 # ドキュメントの更新 {#documentation-updates}
 
 このページを使用して、CX Enterprise Coworker ドキュメントの新しい実質的に更新されたコンテンツを見つけます。 更新は月別に表示され、最新の最初の更新が表示されます。 Coworker for teamsの製品の変更については、[Coworker for teams リリースノート &#x200B;](../coworker-for-teams/release-notes.md)を参照してください。
 
 ## 2026年12月 {#dec-2026}
+
+**2026年12月10日**
+
+* 新規：[同僚](../administration/manage-credits.md)のクレジットを管理します。 管理者は、組織とユーザーのクレジットの使用状況を表示したり、月単位のクレジット制限を設定したり、制限に達した場合のアラートや履行を把握したりできます。
 
 **2026年12月8日**
 
