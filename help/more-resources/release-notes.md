@@ -4,14 +4,16 @@ description: Adobe CX Enterprise Coworkerのリリースと機能アップデー
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ce66c70a1f2db9c46da90d9fb27b0e196660d229
+source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '223'
 ht-degree: 8%
 ---
 # リリースノート {#release-notes}
 
 Adobe CX Enterprise Coworkerの新機能とアップデートについて説明します。 各リリースを日付ごとに確認します。
+
+**関連：** [[!UICONTROL &#x200B; チーム向け同僚] リリースノート &#x200B;](../coworker-for-teams/release-notes.md)。
 
 ## 2026年12月10日（PT） {#december-10-2026}
 
@@ -28,10 +30,6 @@ Adobe CX Enterprise Coworkerの新機能とアップデートについて説明�
 | 機能 | 説明 |
 | --- | --- |
 | グローバル対応 | ローカライズされた製品体験の利用、サポートされている言語での同僚との会話、テキストやリッチテキストの翻訳が可能です。 インターフェイスと会話言語には、英語、スペイン語、フランス語、ドイツ語、イタリア語、ブラジルポルトガル語、簡体字中国語、繁体字中国語、日本語、韓国語が含まれます。 コンテンツローカライゼーションスキルは、[&#x200B; サポートされている翻訳言語](/help/global-readiness.md#supported-translation-languages)にリストされている21の言語をサポートしています。 翻訳前に、共同作業者がサポートされている翻訳ペアを確認します。 アクセスの詳細については、[言語の可用性](/help/global-readiness.md#language-availability)を確認してください。 [&#x200B; グローバル対応](/help/global-readiness.md)の詳細をご覧ください。 |
-
-## Coworker for teams リリースノート {#coworker-release-notes}
-
-* 機能の機能強化と修正については、[[!UICONTROL Coworker for teams] リリースノート &#x200B;](../coworker-for-teams/release-notes.md)を参照してください。 リリースは継続的に配信されます。
 
 ## CX Enterprise の主要なリリースノート {#cx-enterprise-release-notes}
 

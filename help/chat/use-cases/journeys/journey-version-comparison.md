@@ -7,9 +7,9 @@ doc-type: Feature Video
 duration: 243
 last-substantial-update: '2026-11-04T00:00:00.000Z'
 jira: KT-22988
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '140'
 ht-degree: 8%
 ---
 
@@ -21,6 +21,6 @@ Coworkerを使用してAdobe Journey Optimizer ジャーニーのバージョン
 
 ## 関連トピック
 
-- [&#x200B; ジャーニーの共同作業者：バージョン比較のユースケースとサンプルプロンプトのジャーニーツール &#x200B;](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-tools){target="_blank"}
-- [Journey Optimizerの共同作業スキルの概要であるJourney Optimizer](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}の共同作業スキル。
+- [&#x200B; ジャーニーの共同作業者：バージョン比較のユースケースとサンプルプロンプトのジャーニーツール &#x200B;](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-tools){target="_blank"}
+- [Journey Optimizerの共同作業スキルの概要であるJourney Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}の共同作業スキル。
 - [その他の同僚チャットワークフロー](../workflows.md#journeys)

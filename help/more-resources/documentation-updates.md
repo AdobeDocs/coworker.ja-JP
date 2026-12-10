@@ -4,9 +4,9 @@ description: CX Enterprise Coworker ドキュメントの新しい更新され�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: dfe180fcee00a2c8deede0ea2fcc4401f0e339be
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '638'
 ht-degree: 0%
 ---
 # ドキュメントの更新 {#documentation-updates}
@@ -18,6 +18,7 @@ ht-degree: 0%
 **2026年12月10日**
 
 * 新規：[同僚](../administration/manage-credits.md)のクレジットを管理します。 管理者は、組織とユーザーのクレジットの使用状況を表示したり、月単位のクレジット制限を設定したり、制限に達した場合のアラートや履行を把握したりできます。
+* 更新：[同僚チャットワークフロー](../chat/use-cases/workflows.md)。 Journey Optimizer Campaignsと命名されたJourney Optimizer Orchestrated Campaigns セクションには、アクションとAPI トリガーのキャンペーンを作成および管理するためのCampaign Manage スキルも一覧表示されます。
 
 **2026年12月8日**
 
