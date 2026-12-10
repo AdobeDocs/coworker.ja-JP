@@ -4,15 +4,24 @@ description: Adobe CX Enterprise CoworkerのAI基盤について詳しく見る�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 86f96b905c83d202ba5adbc0781582e96f61883e
+source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
 workflow-type: tm+mt
-source-wordcount: '2157'
+source-wordcount: '2212'
 ht-degree: 1%
 ---
 
 # Adobe CX Enterprise CoworkerのAI基盤
 
 Adobe CX Enterprise CoworkerのAI機能を利用すれば、既存のAI ツールからマーケティングインサイトを獲得できます。 ツールを切り替えることなく、自然言語で質問できます。 各プラットフォームで、Adobe Adobe CX Enterprise Coworkerの商品情報を入手できます。
+
+>[!IMPORTANT]
+>
+>[!DNL Real-Time CDP] MCP Betaは2027年1月31日に終了します。 この日付以降、MCP クライアントをBeta サーバーに接続できなくなります。
+>
+>[!DNL Real-Time CDP]で作業を続ける場合は、[!DNL Adobe CX Enterprise Coworker for AI Platforms]を使用してください。
+>[!DNL Claude]、[!DNL ChatGPT]または[!DNL Microsoft Copilot]の[前提条件](#prerequisites)および[&#x200B; セットアップ手順](#set-up-coworker)を確認してください。
+>
+>この通知は、[!DNL Adobe CX Enterprise Coworker]ではなく、[!DNL Real-Time CDP] MCP Betaにのみ適用されます。
 
 利用可能なプラットフォームとその設定手順については、[同僚の設定](#set-up-coworker)を参照してください。
 
@@ -50,7 +59,7 @@ AI プラットフォームでAdobe Workfrontを利用することで、日常�
 
 ## 同僚の設定 {#set-up-coworker}
 
-設定の手順については、使用可能なプラットフォームを選択してください。 セットアップ後、[&#x200B; サンプルプロンプト &#x200B;](#example-prompts)を試してください。
+Select設定の手順に使用できるプラットフォーム。 セットアップ後、[&#x200B; サンプルプロンプト &#x200B;](#example-prompts)を試してください。
 
 * [Microsoft Copilot](#microsoft-365-copilot)
 * [ChatGPT](#chatgpt)
@@ -138,11 +147,11 @@ AI プラットフォームでAdobe Workfrontを利用することで、日常�
 
    カスタマイズがハイライト表示された![&#x200B; クラウドナビゲーション。](./assets/ai-platforms/claude/claude-customize.png)
 
-1. **[!UICONTROL Connectors]**、**[!UICONTROL Discover]**&#x200B;を選択し、**[!UICONTROL Search]**&#x200B;を使用してAdobe CX Enterprise Coworkerを検索します。
+1. Select **[!UICONTROL Connectors]**、次に&#x200B;**[!UICONTROL Discover]**&#x200B;を実行し、**[!UICONTROL 検索]**&#x200B;を使用してAdobe CX Enterprise Coworkerを検索します。
 
    ![&#x200B; 「コネクタ」タブが強調表示され、「カタログを見つける」が開いた状態でページをカスタマイズします。](./assets/ai-platforms/claude/claude-connectors.png)
 
-1. 「**[!UICONTROL Adobe CX Enterprise Coworker]**」を選択し、「**[!UICONTROL クロードに接続]**」を選択します。
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**&#x200B;を選択してから、**[!UICONTROL クラウドに接続]**&#x200B;を選択します。
 
    ![Adobe CX Enterprise Coworker コネクタの詳細（Claude with Connect to Claudeがハイライト表示されている）。](./assets/ai-platforms/claude/claude-connect-coworker.png)
 
@@ -182,7 +191,7 @@ AI プラットフォームでAdobe Workfrontを利用することで、日常�
 
 1. [!DNL Gemini Enterprise]で、**[!UICONTROL Agents]** カタログに移動します。
 1. Adobe CX Enterprise Coworkerを検索します。
-1. **[!UICONTROL Adobe CX Enterprise Coworker]**&#x200B;を選択し、プロンプトを入力して開始します。
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**&#x200B;を開き、プロンプトを入力して開始します。
 
 アイデアについては、[主要なユースケース &#x200B;](#key-use-cases)と[例プロンプト &#x200B;](#example-prompts)を参照してください。
 
@@ -238,7 +247,7 @@ OAuthを使用してWorkfrontに接続し、Adobe アカウントで認証しま
 
    ![IBM watsonx Orchestrate connection settings with OAuth2 Authorization Code authentication and the Coworker server address.](./assets/ai-platforms/ibm/ibm-add-connection.png){width="700"}
 
-1. **[!UICONTROL PKCE]**&#x200B;と&#x200B;**[!UICONTROL メンバー資格情報]**&#x200B;を選択してから、**[!UICONTROL 次へ]**&#x200B;を選択します。
+1. Select **[!UICONTROL PKCE]**&#x200B;と&#x200B;**[!UICONTROL メンバーの資格情報]**&#x200B;を選択してから、**[!UICONTROL 次へ]**&#x200B;を選択します。
 1. **[!UICONTROL ライブ環境の設定]**&#x200B;を完了し、**[!UICONTROL 終了]**&#x200B;を選択して接続を保存します。
 
 <!-- Confirm the customer process for obtaining OAuth settings before publication. -->
@@ -248,8 +257,8 @@ OAuthを使用してWorkfrontに接続し、Adobe アカウントで認証しま
 Adobe IDとの接続を認証するために、メンバーの資格情報を追加します。
 
 1. **[!UICONTROL 設定]** > **[!UICONTROL メンバー資格情報]**&#x200B;に移動し、**[!UICONTROL メンバー資格情報の追加]**&#x200B;を選択します。
-1. 同僚との接続を選択し、**[!UICONTROL 資格情報の設定]**&#x200B;に進みます。
-1. 「**[!UICONTROL 接続して保存]**」を選択し、プロンプトが表示されたらAdobeの資格情報を使用してログインします。
+1. 共同作業者との接続をSelectし、**[!UICONTROL 資格情報の設定]**&#x200B;に進みます。
+1. Select **[!UICONTROL 接続して]**&#x200B;保存し、プロンプトが表示されたらAdobeの資格情報を使用してログインします。
 1. [!DNL IBM watsonx Orchestrate]に戻り、資格情報が正常に追加されたことを確認します。
 
 #### MCP サーバーの登録 {#ibm-register-server}
@@ -266,7 +275,7 @@ Adobe IDとの接続を認証するために、メンバーの資格情報を追
    | [!UICONTROL MCP サーバーのURL] | `https://mcp.coworker.experience.adobe.io` |
    | [!UICONTROL 接続] | 認証した同僚の接続。 |
 
-1. 「**[!UICONTROL 登録]**」を選択し、サーバーの登録とツールの読み込みが完了するのを待ちます。
+1. Select **[!UICONTROL 登録]**&#x200B;して、サーバーの登録とツールの読み込みが完了するのを待ちます。
 
    ![IBM watsonx Orchestrateは、ストリーミング可能なHTTP トランスポートと認証済み接続を使用してCoworker サーバーを登録します。](./assets/ai-platforms/ibm/ibm-register-mcp.png){width="700"}
 
@@ -276,8 +285,8 @@ Adobe IDとの接続を認証するために、メンバーの資格情報を追
 
 1. **[!UICONTROL アクティブなインベントリ]** > **[!UICONTROL エージェント]**&#x200B;に移動し、設定するエージェントを開きます。
 1. **[!UICONTROL ビルド]**&#x200B;で、**[!UICONTROL ツール]**&#x200B;を選択し、**[!UICONTROL ツールを追加]**&#x200B;します。
-1. **[!UICONTROL MCP サーバー]**&#x200B;を選択し、登録済みのCoworker サーバーからツールを見つけます。
-1. 必要な同僚ツールを選択し、**[!UICONTROL エージェントに追加]**&#x200B;を選択します。
+1. Select **[!UICONTROL MCP サーバー]**&#x200B;を使用して、登録済みのCoworker サーバーからツールを見つけます。
+1. 必要な共同作業ツールをSelectしてから、**[!UICONTROL エージェントに追加]**&#x200B;を選択します。
 1. **[!UICONTROL ドラフトプレビュー]**&#x200B;にプロンプトを入力し、応答を確認して、接続が機能することを確認します。
 
 アイデアについては、[主要なユースケース &#x200B;](#key-use-cases)と[例プロンプト &#x200B;](#example-prompts)を参照してください。
@@ -295,8 +304,8 @@ Adobe IDとの接続を認証するために、メンバーの資格情報を追
 [!DNL Databricks Marketplace]からCoworker MCP サービスをインストールします。
 
 1. [!DNL Databricks]で、**[!UICONTROL Marketplace]**&#x200B;に移動し、Adobe Coworkerを検索します。
-1. 「**[!UICONTROL Adobe CX Enterprise Coworker]**」を選択し、「**[!UICONTROL インストール]**」を選択します。
-1. **[!UICONTROL カタログ]**&#x200B;と&#x200B;**[!UICONTROL スキーマ]**&#x200B;を選択し、**[!UICONTROL MCP サービス名]**&#x200B;を入力します。
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**、次に&#x200B;**[!UICONTROL インストール]**&#x200B;を選択します。
+1. **[!UICONTROL カタログ]**&#x200B;と&#x200B;**[!UICONTROL スキーマ]**&#x200B;をSelectしてから、**[!UICONTROL MCP サービス名]**&#x200B;を入力してください。
 1. 次の値を含め、リストで指定された接続設定を保持します。
 
    | フィールド | 値 |
@@ -330,7 +339,7 @@ Adobe IDとの接続を認証するために、メンバーの資格情報を追
 
    Databricks Genie Oneの![Coworker コネクタで、接続済みステータス、使用可能なツール、ツール承認設定が表示されています。](./assets/ai-platforms/databricks/databricks-connectors.png){width="700"}
 
-1. **[!UICONTROL 新しいチャット]**&#x200B;を選択し、「Adobe Coworkerを使用して、公開されたオーディエンスを一覧表示する」などのプロンプトを入力します。
+1. Select **[!UICONTROL 新しいチャット]**&#x200B;を開き、「Adobe Coworkerを使用して、公開されたオーディエンスを一覧表示する」などのプロンプトを入力します。
 
 アイデアについては、[主要なユースケース &#x200B;](#key-use-cases)と[例プロンプト &#x200B;](#example-prompts)を参照してください。
 
