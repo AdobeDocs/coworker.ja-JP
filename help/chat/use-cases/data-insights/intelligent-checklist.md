@@ -1,9 +1,29 @@
 ---
 title: Coworker プロジェクトでの実装チェックリストの生成
 description: Coworker Projectsが、実装ガイド計画から事前入力された実装チェックリストを生成する方法と、割り当てて追跡できる手順について説明します。
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -32,6 +52,9 @@ Adobe CX Enterprise Coworkerでは、Coworker プロジェクトで実装チェ�
 
 * チームが先に進む前に承認が必要なステップについて、承認ゲートを導入します。
 
+## Customer Journey Analyticsの実装計画：ステップバイステップ計画
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## 始める前に
 
@@ -59,9 +82,9 @@ Adobe CX Enterprise Coworkerでは、Coworker プロジェクトで実装チェ�
 
 1. Coworkerにログインします。
 
-1. ナビゲーションパネルで「[!UICONTROL **プロジェクト**]」を選択します。
+1. ナビゲーションパネルのSelect [!UICONTROL **プロジェクト**]。
 
-1. [!UICONTROL **新しいプロジェクト**]&#x200B;を選択し、実装ガイド計画に一致する定義済みプレイブックを選択します。
+1. Select [!UICONTROL **新しいプロジェクト**]&#x200B;を作成したら、実装ガイド計画に一致する定義済みのプレイブックを選択します。
 
    Coworkerは、パスの順序付きステップがあらかじめ入力されたプロジェクトにプランを変換します。
 
