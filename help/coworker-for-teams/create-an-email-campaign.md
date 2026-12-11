@@ -4,10 +4,10 @@ title: メールキャンペーンの作成
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c016088569c32dce8357ce56f6783cd7ef84b145
+source-git-commit: 2ceb60f43620f379feed75325d9b61ef2aa3aa31
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 0%
+source-wordcount: '1168'
+ht-degree: 1%
 ---
 # メールキャンペーンの作成 {#create-an-email-campaign}
 
@@ -110,13 +110,54 @@ _使用するタイミング：必要な情報が分かっているかもしれ�
   * 「本文を短くします。」
   * “call to actionを強くする”。
 
-また、AI ボタンを使用して、件名またはプリヘッダーを絞り込むこともできます。
+**送信者設定**&#x200B;をクリックすると、AI ボタンを使用して、メールの件名またはプリヘッダーを絞り込むことができます。
 
-![](./assets/create-an-email-campaign-4.png)
+![](./assets/create-an-email-campaign-4.png){width="600" zoomable="yes"}
 
 >[!TIP]
 >
->Campaignsの同僚エディターまたはダイアログ（キャンペーン、ジャーニーなど）でエスケープキーを押します。 素早く離脱できます。
+>Coworker グループ版エディターまたはダイアログ（キャンペーン、ジャーニーなど）でエスケープキーを押します。 素早く離脱できます。
+
+### エディターでのアクション
+
+**デスクトップとモバイルの表示**
+
+モバイルまたはデスクトップのアイコンをSelectで表示し、各フォーマットでメールがどのように表示されるかを確認したり、必要に応じて変更を加えたりできます。
+
+![](./assets/create-an-email-campaign-5.png)
+
+**バージョン履歴**
+
+バージョン履歴アイコンをクリックして以前のバージョンの電子メールをすべて確認し、必要に応じて元のバージョンに戻します。
+
+![](./assets/create-an-email-campaign-6.png)
+
+**画像とテキストを生成**
+
+画像またはテキストの本文をSelectし、AI アイコンをクリックしてコンテンツを生成または再生成します。
+
+**画像**：画像を作成または編集するためのプロンプトを入力します。
+
+![](./assets/create-an-email-campaign-7.png)
+
+**テキスト**: テキストを短くする、トーンを更新する、または完全に書き換える。 カスタム命令を入力することもできます。
+
+![](./assets/create-an-email-campaign-8.png)
+
+**Adobe Expressで画像を編集**
+
+Adobe Expressを使用して、Coworker for teamsで画像を編集します。 ライセンスの有無にかかわらず使用できます。
+
+![](./assets/create-an-email-campaign-9.png)
+
+**ライセンスを持つユーザー**: Adobe Express Web エディターに完全にアクセスできるため、アセットの設定を調整したり、Fireflyでコンテンツを生成したり、テキストを追加したり、その他のカスタマイズを適用したりすることができます。 詳しくは、[Adobe Express ドキュメント &#x200B;](https://helpx.adobe.com/jp/express/web.html)を参照してください。
+
+**ライセンスのないユーザー**：次のいずれかのツールを使用できます。
+
+* 画像のサイズ変更
+* 背景の削除
+* 画像の切り抜き
+* JPEG または PNG への変換
 
 ## ステップ 5：テストメールを送信する
 
@@ -126,7 +167,7 @@ _使用するタイミング：必要な情報が分かっているかもしれ�
 >
 >現時点では、テストメールは自分にしか送信できず、一度にひとつしか送信できません。
 
-![](./assets/create-an-email-campaign-5.png)
+![](./assets/create-an-email-campaign-10.png)
 
 ## ステップ 6：キャンペーンの開始
 
@@ -161,3 +202,7 @@ CSV ファイルに「リッチ」な隠し文字が含まれていないこと�
 **下書きキャンペーンをレビュー用にチームメイトと共有するにはどうすればよいですか？**
 
 現時点では「共有」ボタンはありません。 ただし、コンテンツをHTMLとしてダウンロードすることも、PDFまたはWord ドキュメントとして書き出すこともできます。
+
+**Adobeは画像の資格情報を保持しますか？**
+
+はい、書き出しまたはダウンロードによってコンテンツの資格情報が保持され、エンドユーザーの受信トレイに送信された電子メール（テストメールの送信またはキャンペーンの起動）では、コンテンツの資格情報が保持されます。 [詳細情報](/help/coworker-for-teams/c2pa-metadata.md)
