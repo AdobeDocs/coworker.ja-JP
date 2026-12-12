@@ -64,7 +64,7 @@ Adobe CX Enterprise Coworkerには、Edge Network上のAdobe Streaming Media （
 
 ## ストリーミングメディア実装の計画、実装、検証
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510444/?captions=jpn&learn=on&enablevpops)
 
 ## 始める前に
 
