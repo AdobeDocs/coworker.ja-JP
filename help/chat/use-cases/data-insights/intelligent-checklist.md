@@ -54,7 +54,7 @@ Adobe CX Enterprise Coworkerでは、Coworker プロジェクトで実装チェ�
 
 ## Customer Journey Analyticsの実装計画：ステップバイステップ計画
 
->[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510421/?captions=jpn&learn=on&enablevpops)
 
 ## 始める前に
 
