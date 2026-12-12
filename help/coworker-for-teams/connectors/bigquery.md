@@ -24,13 +24,13 @@ Google BigQuery データセットのテーブルをクエリして、キャン�
 
 ## つながる方法
 
-1. [Coworker for teamsのホームページ ](https://coworker-campaigns.experience.adobe.com/){target="_blank"}で、**Context**&#x200B;をクリックし、**Connectors**&#x200B;を選択します。
+1. [Coworker for teamsのホームページ &#x200B;](https://coworker-campaigns.experience.adobe.com/){target="_blank"}で、**Context**&#x200B;をクリックし、**Connectors**&#x200B;を選択します。
 
-   ![ チームの同僚は、コンテキストが展開され、コネクタが強調表示されたナビゲーションを残しました](./assets/bigquery-1.png)
+   ![&#x200B; チームの同僚は、コンテキストが展開され、コネクタが強調表示されたナビゲーションを残しました](./assets/bigquery-1.png)
 
 1. 「**統合を追加**」をクリックします。
 
-   ![ コネクタ画面に統合ボタンを追加](./assets/bigquery-2.png)
+   ![&#x200B; コネクタ画面に統合ボタンを追加](./assets/bigquery-2.png)
 
    >[!NOTE]
    >
@@ -38,7 +38,7 @@ Google BigQuery データセットのテーブルをクエリして、キャン�
 
 1. BigQuery行で、**Connect**&#x200B;をクリックします。
 
-   ![接続ボタン付きのBigQuery コネクタタイル ](./assets/bigquery-3.png)
+   ![接続ボタン付きのBigQuery コネクタタイル &#x200B;](./assets/bigquery-3.png)
 
 1. BigQuery **プロジェクト ID**、**サービスアカウントキー**、**クライアントメール**、および&#x200B;**000**&#x200B;を入力します。 「**データセット**」をクリックします。
 
