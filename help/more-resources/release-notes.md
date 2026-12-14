@@ -13,7 +13,7 @@ ht-degree: 79%
 
 Adobe CX Enterprise Coworker の新機能とアップデートについて説明します。 各リリースを日付別にレビューしてください。
 
-**関連：** [[!UICONTROL  チーム向け同僚] リリースノート ](../coworker-for-teams/release-notes.md)。
+**関連：** [[!UICONTROL &#x200B; チーム向け同僚] リリースノート &#x200B;](../coworker-for-teams/release-notes.md)。
 
 ## 2026年12月10日（PT） {#december-10-2026}
 
@@ -21,7 +21,7 @@ Adobe CX Enterprise Coworker の新機能とアップデートについて説明
 
 | 機能 | 説明 |
 | --- | --- |
-| クレジットの管理 | 管理者は、契約クレジット、利用可能クレジット、消費されたクレジットを表示し、組織および個々のユーザーの使用状況を監視し、月次クレジット制限を設定できます。 [ クレジットの管理](/help/administration/manage-credits.md)の詳細をご覧ください。 |
+| クレジットの管理 | 管理者は、契約クレジット、利用可能クレジット、消費されたクレジットを表示し、組織および個々のユーザーの使用状況を監視し、月次クレジット制限を設定できます。 [&#x200B; クレジットの管理](/help/administration/manage-credits.md)の詳細をご覧ください。 |
 
 ## 2026年12月7日（PT） {#december-7-2026}
 
