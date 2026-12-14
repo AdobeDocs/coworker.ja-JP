@@ -104,7 +104,7 @@ ht-degree: 2%
 
 1. **[!UICONTROL カスタマイズ]**&#x200B;を開き、**[!UICONTROL ユーザー]**&#x200B;を選択してから、**[!UICONTROL 外部コネクタ]**&#x200B;を選択します。
 
-1. **[!UICONTROL Databricks Genie One]** カードを検索します。 組織がコネクタを設定していない場合、カードに「**[!UICONTROL 未設定]**」と「**[!UICONTROL まだ利用できません」と表示されます。 管理者がこの設定を行う必要があります。]** メンバーに&#x200B;**[!UICONTROL Configure]** ボタンはないので、管理者に[ コネクタの設定](#configure-organization)を依頼してください。
+1. **[!UICONTROL Databricks Genie One]** カードを検索します。 組織がコネクタを設定していない場合、カードに「**[!UICONTROL 未設定]**」と「**[!UICONTROL まだ利用できません」と表示されます。 管理者がこの設定を行う必要があります。]** メンバーに&#x200B;**[!UICONTROL Configure]** ボタンはないので、管理者に[&#x200B; コネクタの設定](#configure-organization)を依頼してください。
 
 1. カードに「**[!UICONTROL ログインが必要]**」と表示されたら、コネクタを開いてログインを開始し、目的のアカウントで[!DNL Databricks]にログインします。 必要なシングルサインオン（SSO）または多要素認証（MFA）の手順を完了します。
 
