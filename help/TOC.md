@@ -6,9 +6,9 @@ description: CX EnterpriseのAI ツールについてご確認ください。 CX
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 7d6769679218c2f7f8d26aad30df051cbfeb54dc
+source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
 workflow-type: tm+mt
-source-wordcount: '427'
+source-wordcount: '428'
 ht-degree: 21%
 ---
 
@@ -24,7 +24,7 @@ ht-degree: 21%
 - 共同作業者チャット {#chat}
   - [さらに詳しく](./chat/overview.md)
   - [同僚とのチャットを始める](./chat/ui-guide.md)
-  - {hide-from-toc}[遊び場での同僚のチャット &#x200B;](./playground-coworker-chat.md)
+  - {hide-from-toc}[遊び場での同僚のチャット ](./playground-coworker-chat.md)
   - ワークフロー {#use-cases}
     - [共同作業者チャットワークフロー](./chat/use-cases/workflows.md)
     - データインサイト {#data-insights}
@@ -55,7 +55,7 @@ ht-degree: 21%
       - マーケティングの測定とアトリビューション {#marketing-measurement-and-attribution}
         - [概要](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
     - データオンボーディング {#data-onboarding}
-      - {hide-from-toc}[同僚とのデータのオンボーディング &#x200B;](./agents/data-onboarding-skill.md)
+      - {hide-from-toc}[同僚とのデータのオンボーディング ](./agents/data-onboarding-skill.md)
     - データ管理 {#data-management}
       - [SQLを使用したデータの準備と管理](./chat/use-cases/data-management/sql-data-prep.md)
       - [データレイクの管理](./chat/use-cases/data-management/manage-data-lake-retention.md)
@@ -108,7 +108,7 @@ ht-degree: 21%
     - [組織のプラグインの管理](./customizations/plugins/manage-plugins-for-your-org.md)
   - 外部コネクタ {#external-connectors}
     - {hide-from-toc}[Amazon Ads](./customizations/external-connectors/amazon-ads.md)
-    - {hide-from-toc}[Databricks Genie](./customizations/external-connectors/databricks-genie.md)
+    - {hide-from-toc}[Databricks Genie One](./customizations/external-connectors/databricks-genie.md)
     - {hide-from-toc}[Google 広告](./customizations/external-connectors/google-ads.md)
     - {hide-from-toc}[Google BigQuery](./customizations/external-connectors/google-bigquery.md)
     - {hide-from-toc}[Google Cloud Storage](./customizations/external-connectors/google-cloud-storage.md)
