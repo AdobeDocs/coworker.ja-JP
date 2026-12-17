@@ -4,10 +4,10 @@ description: Adobe CX Enterprise Coworker のリリースと機能アップデ�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
 workflow-type: tm+mt
-source-wordcount: '223'
-ht-degree: 79%
+source-wordcount: '226'
+ht-degree: 75%
 ---
 # リリースノート {#release-notes}
 
@@ -29,7 +29,7 @@ Adobe CX Enterprise Coworker の新機能とアップデートについて説明
 
 | 機能 | 説明 |
 | --- | --- |
-| グローバル対応 | ローカライズされた製品エクスペリエンスを使用し、サポートされている言語で Coworker チャットを使用して会話し、テキストやリッチテキストを翻訳します。 インターフェイスと会話言語には、英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語（ブラジル）、簡体字中国語、繁体字中国語、日本語、韓国語が含まれます。 コンテンツローカライゼーションスキルでは、[サポートされている翻訳言語](/help/global-readiness.md#supported-translation-languages)に一覧表示される 21 の言語をサポートしています。 Coworker では、翻訳する前に、サポートされている翻訳ペアをチェックします。 アクセスについて詳しくは、[言語の可用性](/help/global-readiness.md#language-availability)をレビューしてください。 詳しくは、[グローバル対応](/help/global-readiness.md)を参照してください。 |
+| グローバル対応 | ローカライズされた製品エクスペリエンスを使用し、サポートされている言語で Coworker チャットを使用して会話し、テキストやリッチテキストを翻訳します。 インターフェイスと会話言語には、英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語（ブラジル）、簡体字中国語、繁体字中国語、日本語、韓国語が含まれます。 コンテンツローカライゼーションスキルでは、[サポートされている翻訳言語](/help/global-readiness.md#supported-translation-languages)に一覧表示される 21 の言語をサポートしています。 翻訳前に、サポートされているソースとターゲットの言語のペアを確認します。 アクセスについて詳しくは、[言語の可用性](/help/global-readiness.md#language-availability)をレビューしてください。 詳しくは、[グローバル対応](/help/global-readiness.md)を参照してください。 |
 
 ## CX Enterprise の主要なリリースノート {#cx-enterprise-release-notes}
 
