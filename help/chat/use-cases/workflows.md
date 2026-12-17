@@ -4,9 +4,9 @@ title: 共同作業者チャットワークフロー
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
+source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
 workflow-type: tm+mt
-source-wordcount: '9619'
+source-wordcount: '9613'
 ht-degree: 9%
 ---
 # 共同作業者チャットワークフロー {#use-cases}
@@ -308,8 +308,8 @@ Adobe Adobe Journey Optimizerなら、共同作業チャットを利用して、
 **関連情報**
 
 * [Adobe Campaignの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/get-started){target="_blank"}では、Adobe Campaign v8の概要を説明しています。
-* [AIの操作](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/ai-features){target="_blank"}では、Adobe Campaign v8でCoworkerと利用可能なスキルの概要が提供されます。
-* [Campaign WebでのAIの操作](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/start/ai-features){target="_blank"}は、Campaign WebからCoworkerを開く方法を説明し、提案されたプロンプトを一覧表示します。
+* [Coworker](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"}は、Adobe Campaign v8でCoworkerと利用可能なスキルの概要を提供します。
+* Campaign Web[&#128279;](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}のCoworkerは、Campaign WebからCoworkerを開く方法を説明し、提案されたプロンプトを一覧表示します。
 
 ## 最適化
 
