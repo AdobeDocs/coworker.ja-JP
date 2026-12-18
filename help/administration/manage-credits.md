@@ -1,7 +1,7 @@
 ---
 title: Coworkerでのクレジットの管理
 description: クレジットの使用状況を表示する方法、ユーザーの月単位クレジット制限を設定する方法、Adobe CX Enterprise Coworkerのアラートを理解する方法について説明します。 自社の消費量を監視し、支出を管理。
-last-substantial-update: '2026-12-02T00:00:00.000Z'
+last-substantial-update: 2026-12-18
 level: Beginner
 role: Admin
 product_v2:
@@ -13,10 +13,10 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
-source-wordcount: '1462'
-ht-degree: 0%
+source-wordcount: '1436'
+ht-degree: 1%
 ---
 <!--
 DRAFT. Sources: product demo transcript and the Monetization PRD (December release).
@@ -35,8 +35,6 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 >
 >信用管理は徐々に普及しています。 **[!UICONTROL 管理者設定]**&#x200B;に&#x200B;**[!UICONTROL クレジット]**&#x200B;が表示されない場合、組織にはまだクレジットがありません。
 
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
-
 ## 始める前に {#before-you-begin}
 
 クレジットの使用状況を表示したり、クレジット制限を設定したりするには、共同作業者の管理者である必要があります。 クレジット管理を利用するのにAdobe Experience Platformライセンスは必要ありません。
@@ -48,7 +46,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 ## クレジット管理の仕組み {#how-credits-work}
 
-各組織には、契約期間の合計ライセンスクレジット数があります。 従業員がクレジットを使用する場合： クレジット管理では、管理者は次の制御を行うことができます。
+各組織には、年間ライセンス期間の合計ライセンスクレジット数があります。 従業員がクレジットを使用する場合： クレジット管理では、管理者は次の制御を行うことができます。
 
 * **表示：**&#x200B;組織のライセンス済み、使用済み、利用可能なクレジット、使用状況、および各ユーザーの使用状況を表示します。
 * **制限：**&#x200B;各ユーザーに対して月単位のクレジット制限を設定します。
@@ -63,35 +61,35 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 1. プロファイルメニューを開き、**[!UICONTROL 管理者設定]**&#x200B;をクリックします。
 1. 「**[!UICONTROL クレジット]**」をクリックします。
 
-   **[!UICONTROL クレジット]** ページが開き、2つのタブが表示されます：**[!UICONTROL 概要]**&#x200B;と&#x200B;**[!UICONTROL クレジット使用状況]**。
-
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   **[!UICONTROL クレジット]** ページが開き、**[!UICONTROL 概要]**&#x200B;と&#x200B;**[!UICONTROL 割り当て]**&#x200B;の2つのタブが表示されます。
 
 ## クレジット使用状況の表示 {#view-credit-usage}
 
-使用状況ビューを使用して、組織および各ユーザーの使用状況を監視します。 使用状況データは4時間以内に更新されるため、最近のアクティビティがまだ表示されない場合があります。
+使用状況ビューを使用して、組織および各ユーザーの使用状況を監視します。 使用状況データは2時間以内に更新されるため、最近のアクティビティがまだ表示されない場合があります。
 
 1. [&#x200B; クレジット管理を開く](#open-credit-management)。
 
-   ![契約の使用状況、選択した期間の使用状況、使用状況チャートを表示するクレジット ページ。](./assets/credits-overview.png)
+   ![選択した期間に使用されたクレジット、選択した期間の使用状況、使用状況グラフを表示するクレジット ページ。](./assets/credits-overview.png)
 
-1. **[!UICONTROL 概要]**&#x200B;をクリックします。
+1. [!UICONTROL &#x200B; クレジット &#x200B;] ページで、**[!UICONTROL 概要]**&#x200B;をクリックします。
 1. Selectは、最初のドロップダウンメニューの期間タイプ（例：**[!UICONTROL 月]**）です。
 1. 矢印または2番目のドロップダウンメニューを使用してピリオドをSelectします。
 
    日付はすべてUTCです。 このページには、データが実行される日付が表示されます。
 
-1. **[!UICONTROL 契約の使用状況]**&#x200B;を確認します。契約期間全体の使用状況が表示されます。
+1. 使用されている&#x200B;**[!UICONTROL クレジット]**&#x200B;とその横または下に表示されている日付範囲を確認します。選択した期間の使用状況が表示されます。 例えば、**[!UICONTROL クレジットが使用されています・ 12月1日 – 12月18]**。
 
-   * 進捗バーには、合計契約クレジットのうち使用されたクレジットが表示されます。例えば、使用された40,000 クレジットのうち3,297 クレジット（8%）と残りのクレジットが表示されます。
+   * 進捗状況バーには、年間合計ライセンスクレジットのうち使用されたクレジットと残りのクレジットが表示されます。
    * ステータスインジケーターは、制限の範囲内にあるかどうかを示します（例：**[!UICONTROL 制限の範囲内]**）。
    * データソース （**[!UICONTROL ライセンス使用状況]**）と最終更新日時がプログレスバーの下に表示されます。
 
 1. 選択した期間の概要カードを確認します。
 
-   * **[!UICONTROL 契約クレジット]**&#x200B;には、契約に含まれるクレジットと、契約期間の開始日と終了日が表示されます。
-   * **[!UICONTROL 使用済み]**&#x200B;には、選択した期間に使用されたクレジットが表示され、前期間と比較されます。
-   * **[!UICONTROL 残り]**&#x200B;には、選択した期間の1日当たりの平均使用量を含む、契約に残っているクレジットが表示されます。
+   * **[!UICONTROL か月]**&#x200B;のビューでは、2番目のカードは&#x200B;**[!UICONTROL 月分割]**&#x200B;です。 年間ライセンスクレジットから得られた月額の提案された金額が表示されます。 この金額は提案であり、制限ではありません。
+   * **[!UICONTROL 使用済み]**&#x200B;には、選択した期間に使用されたクレジットが表示され、前期間と比較されます。 **[!UICONTROL 年]** ビューでは、このカードには日別平均利用状況も表示されます。
+   * **[!UICONTROL か月]**&#x200B;のビューでは、**[!UICONTROL 今月の残り]**&#x200B;は、選択した月に残っているクレジットを表示します。
+
+   クレジットは毎年ライセンスされています。 **[!UICONTROL 月]**&#x200B;および&#x200B;**[!UICONTROL 四半期]**&#x200B;のビューでは、バナーは、月間金額が均等に分割され、制限ではなく提案に過ぎないと説明しています。 バナーを使用して、選択した期間の残りの金額を解釈します。 これはクレジット制限を表すものではありません。
 
    使用済みクレジットは、ライセンス開始日の記念日にリセットされます。 未使用のクレジットは引き継ぎません。
 
@@ -99,11 +97,11 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
    * **[!UICONTROL 累積使用状況]**&#x200B;は、選択した期間に使用されたクレジットの実行合計を示します。
    * **[!UICONTROL 1日の利用状況]**&#x200B;には、選択した期間に毎日利用されたクレジットが表示されます。 点線は、1日の平均を示します。
-   * **[!UICONTROL 月間合計]**&#x200B;には、契約期間の各月に使用されたクレジットが表示されます。 Selectは1か月で見る。 契約期間が最初の月を通して始まる場合、最初の月は月の一部しかカバーできません。
+   * **[!UICONTROL 月間合計]**&#x200B;には、年間ライセンス期間の各月に使用されたクレジットが表示されます。 Selectは1か月で見る。 ライセンス期間の一部が最初の月に開始された場合、最初の月は月の一部のみをカバーできます。
 
-   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu and whether "Used" compares to the same days of the previous month. -->
 
-1. 「**[!UICONTROL クレジット使用状況]**」をクリックします。
+1. 「**[!UICONTROL 割り当て]**」をクリックします。
 1. ユーザーのテーブルを確認します。
 
    このページには、使用状況がリセットされた日付と、制限が最後に更新された日時が表示されます。 テーブルには次の列があります。
@@ -130,12 +128,12 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 ## 月次クレジット制限の設定 {#set-credit-limits}
 
-毎月のクレジット制限を設定し、各ユーザーが支払えるクレジット数を制御できます。 1人のユーザー、選択したユーザー、またはすべてのユーザーに対して制限を設定できます。 契約期間に関係なく、各暦月（UTC）の開始時にリセットされる制限があります。 「**[!UICONTROL クレジット使用状況]**」タブには、次のリセットの日付が表示されます。
+毎月のクレジット制限を設定し、各ユーザーが支払えるクレジット数を制御できます。 1人のユーザー、選択したユーザー、またはすべてのユーザーに対して制限を設定できます。 年間ライセンス期間に関係なく、各暦月（UTC）の開始時にリセットされる制限。 「**[!UICONTROL 割り当て]**」タブには、次のリセットの日付が表示されます。
 
 1. [&#x200B; クレジット管理を開く](#open-credit-management)。
-1. 「**[!UICONTROL クレジット使用状況]**」をクリックします。
+1. 「**[!UICONTROL 割り当て]**」をクリックします。
 
-   ![月間制限と「すべてのユーザーの制限を設定」ボタンを含むユーザーのテーブルを表示するクレジット使用状況タブ。](./assets/credit-usage.png)
+   ![割り当てタブには、月間制限と「すべてのユーザーの制限を設定」ボタンを含むユーザーのテーブルが表示されます。](./assets/credits-allocation.png)
 
    この表には、Coworkerにアクセスできるユーザーとテクニカル（サービス）アカウントが一覧表示されます。 Coworkerからブロックされているユーザーは、資格がなく、クレジットを受け取りません。
 
@@ -151,24 +149,13 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 1. 次のいずれかのオプションを選択します。
 
-   * **[!UICONTROL 推奨される制限]:**&#x200B;共同作業者は、各ユーザーの月間制限を計算します。 詳しくは、[提案された制限の計算方法](#suggested-limit)を参照してください。
    * **[!UICONTROL カスタム制限]:**&#x200B;選択したユーザーが毎月使用できるクレジット数を入力します。 例えば、「100」と入力すると、選択した50人のユーザーを1か月あたり100 クレジットに制限できます。 0を入力すると、ユーザーはCoworkerを開きますが、送信プロンプトの送信をブロックできます。
    * **[!UICONTROL 制限なし]:**&#x200B;選択したユーザーを制限から除外します。 使用状況は引き続き追跡されます。 このオプションは、経営陣や管理者など、Coworkerの機能を検討する必要があるユーザーに使用します。
-
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. 選択範囲の概要を確認します。
 1. 「**[!UICONTROL 適用]**」をクリックします。
 
-   ユーザーリストに、選択した各ユーザーの月間制限が表示されるようになりました。 新規ユーザーには、最初に使用するユーザーからデフォルトの制限が適用されます（設定した場合）。
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
-
-### 提案された制限の計算方法 {#suggested-limit}
-
-推奨される制限は、毎月利用可能なクレジットを対象ユーザー数で割り、結果を最も近い100 クレジットに丸めます。 毎月の利用可能なクレジットは、現在の契約期間の残りのクレジットを、契約の残りの月で割ったものです。 対象ユーザーは、Coworkerにアクセスできるユーザーで、免除されないユーザーです。 共同作業者は、契約が更新されたときに提案を再計算します。
-
-<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
+   ユーザーリストに、選択した各ユーザーの月間制限が表示されるようになりました。
 
 ## アラートと制限について {#alerts-and-enforcement}
 
@@ -187,13 +174,11 @@ Coworkerは、使用が月間制限に近づくとユーザーと管理者に通
 * 通知は、通知設定で選択した各人物が選択したチャネルに送信されます。 ユーザーと管理者には専用のメールが届きません。
 * 例えば、組織全体のライセンス済みクレジットの80%に達した場合など、組織レベルでのアラートはまだ利用できません。
 
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
-
 ユーザーがブロックされると、組織の管理者の名前とメールアドレスを一覧表示するダイアログを開くことができます。 ユーザーを続行するには、月間制限を[上げるか削除します](#set-credit-limits)。
 
 <!-- FLAG: Confirm that raising or removing the limit takes effect immediately (PRD notes up to 20 minutes of lead time for enforcement). -->
 
-## このトピックの詳細ヘルプ {#more-help}
+## このトピックに関するその他のヘルプ {#more-help}
 
 * [同僚のアクセス制御](./access-control.md)
 * [Audit Coworker イベント](./audit.md)
