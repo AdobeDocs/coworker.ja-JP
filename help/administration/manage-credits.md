@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 477028ca0c75dc784c285cbf48ac4e327ed1006d
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
 source-wordcount: '1436'
 ht-degree: 1%
@@ -34,8 +34,6 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 >[!NOTE]
 >
 >信用管理は徐々に普及しています。 **[!UICONTROL 管理者設定]**&#x200B;に&#x200B;**[!UICONTROL クレジット]**&#x200B;が表示されない場合、組織にはまだクレジットがありません。
-
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
 
 ## 始める前に {#before-you-begin}
 
@@ -59,23 +57,21 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 ## クレジット管理を開く {#open-credit-management}
 
-1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン &#x200B;](/help/chat/ui-guide.md#sign-in)」を参照してください。
+1. 「同僚」エクスペリエンスを開きます。 手順については、「[同僚にログイン ](/help/chat/ui-guide.md#sign-in)」を参照してください。
 1. プロファイルメニューを開き、**[!UICONTROL 管理者設定]**&#x200B;をクリックします。
 1. 「**[!UICONTROL クレジット]**」をクリックします。
 
    **[!UICONTROL クレジット]** ページが開き、**[!UICONTROL 概要]**&#x200B;と&#x200B;**[!UICONTROL 割り当て]**&#x200B;の2つのタブが表示されます。
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
-
 ## クレジット使用状況の表示 {#view-credit-usage}
 
 使用状況ビューを使用して、組織および各ユーザーの使用状況を監視します。 使用状況データは2時間以内に更新されるため、最近のアクティビティがまだ表示されない場合があります。
 
-1. [&#x200B; クレジット管理を開く](#open-credit-management)。
+1. [ クレジット管理を開く](#open-credit-management)。
 
    ![選択した期間に使用されたクレジット、選択した期間の使用状況、使用状況グラフを表示するクレジット ページ。](./assets/credits-overview.png)
 
-1. [!UICONTROL &#x200B; クレジット &#x200B;] ページで、**[!UICONTROL 概要]**&#x200B;をクリックします。
+1. [!UICONTROL  クレジット ] ページで、**[!UICONTROL 概要]**&#x200B;をクリックします。
 1. Selectは、最初のドロップダウンメニューの期間タイプ（例：**[!UICONTROL 月]**）です。
 1. 矢印または2番目のドロップダウンメニューを使用してピリオドをSelectします。
 
@@ -93,7 +89,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
    * **[!UICONTROL 使用済み]**&#x200B;には、選択した期間に使用されたクレジットが表示され、前期間と比較されます。 **[!UICONTROL 年]** ビューでは、このカードには日別平均利用状況も表示されます。
    * **[!UICONTROL か月]**&#x200B;のビューでは、**[!UICONTROL 今月の残り]**&#x200B;は、選択した月に残っているクレジットを表示します。
 
-   クレジットは毎年ライセンスされています。 **[!UICONTROL 月]**&#x200B;および&#x200B;**[!UICONTROL 四半期]**&#x200B;のビューでは、バナーは、月間金額が均等に分割され、制限ではなく提案に過ぎないと説明しています。 バナーを使用して、選択した期間の残りの金額を解釈します。クレジット制限を表すものではありません。
+   クレジットは毎年ライセンスされています。 **[!UICONTROL 月]**&#x200B;および&#x200B;**[!UICONTROL 四半期]**&#x200B;のビューでは、バナーは、月間金額が均等に分割され、制限ではなく提案に過ぎないと説明しています。 バナーを使用して、選択した期間の残りの金額を解釈します。 これはクレジット制限を表すものではありません。
 
    使用済みクレジットは、ライセンス開始日の記念日にリセットされます。 未使用のクレジットは引き継ぎません。
 
@@ -113,7 +109,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
    * **[!UICONTROL ユーザー]**&#x200B;には、各ユーザーの名前と電子メールアドレスが表示されます。 列の見出しをクリックして、表を並べ替えます。
    * 今月&#x200B;**[!UICONTROL クレジット]**&#x200B;には、ユーザーが今月使用したクレジットが表示されます。
    * **[!UICONTROL 月間制限]**&#x200B;はユーザーの制限を示します。ユーザーが免除されている場合は&#x200B;**[!UICONTROL 制限なし]**。
-   * 制限&#x200B;**の**%は、ユーザーが使用した制限の割合を示し、進行状況バーが表示されます。
+   * 制限&#x200B;]**の**[!UICONTROL %は、ユーザーが使用した制限の割合を示し、進行状況バーが表示されます。
    * **[!UICONTROL ステータス]**&#x200B;は、ユーザーが&#x200B;**[!UICONTROL アクティブ]**、**[!UICONTROL 非アクティブ]**、または上限（**[!UICONTROL 上限]**）に達したかどうかを示します。
 
    テーブルの上のカウンターは、ユーザー数を示します。例えば、126人中50人です。 ユーザーを検索するには、**[!UICONTROL 検索]**&#x200B;に名前または電子メールアドレスを入力します。
@@ -134,7 +130,7 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
 
 毎月のクレジット制限を設定し、各ユーザーが支払えるクレジット数を制御できます。 1人のユーザー、選択したユーザー、またはすべてのユーザーに対して制限を設定できます。 年間ライセンス期間に関係なく、各暦月（UTC）の開始時にリセットされる制限。 「**[!UICONTROL 割り当て]**」タブには、次のリセットの日付が表示されます。
 
-1. [&#x200B; クレジット管理を開く](#open-credit-management)。
+1. [ クレジット管理を開く](#open-credit-management)。
 1. 「**[!UICONTROL 割り当て]**」をクリックします。
 
    ![割り当てタブには、月間制限と「すべてのユーザーの制限を設定」ボタンを含むユーザーのテーブルが表示されます。](./assets/credits-allocation.png)
@@ -156,14 +152,10 @@ Adobe CX Enterprise Coworkerのクレジット管理では、自社と各ユー�
    * **[!UICONTROL カスタム制限]:**&#x200B;選択したユーザーが毎月使用できるクレジット数を入力します。 例えば、「100」と入力すると、選択した50人のユーザーを1か月あたり100 クレジットに制限できます。 0を入力すると、ユーザーはCoworkerを開きますが、送信プロンプトの送信をブロックできます。
    * **[!UICONTROL 制限なし]:**&#x200B;選択したユーザーを制限から除外します。 使用状況は引き続き追跡されます。 このオプションは、経営陣や管理者など、Coworkerの機能を検討する必要があるユーザーに使用します。
 
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
-
 1. 選択範囲の概要を確認します。
 1. 「**[!UICONTROL 適用]**」をクリックします。
 
    ユーザーリストに、選択した各ユーザーの月間制限が表示されるようになりました。
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
 
 ## アラートと制限について {#alerts-and-enforcement}
 
@@ -181,8 +173,6 @@ Coworkerは、使用が月間制限に近づくとユーザーと管理者に通
 * 毎週の要約は、月曜日の09:00 UTCに送信されます。 制限の80%以上のユーザー数と、個人名のない100%のユーザー数を示します。 日や時間は変えられません。
 * 通知は、通知設定で選択した各人物が選択したチャネルに送信されます。 ユーザーと管理者には専用のメールが届きません。
 * 例えば、組織全体のライセンス済みクレジットの80%に達した場合など、組織レベルでのアラートはまだ利用できません。
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 ユーザーがブロックされると、組織の管理者の名前とメールアドレスを一覧表示するダイアログを開くことができます。 ユーザーを続行するには、月間制限を[上げるか削除します](#set-credit-limits)。
 
