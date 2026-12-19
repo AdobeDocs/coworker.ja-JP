@@ -308,7 +308,7 @@ Adobe Adobe Journey Optimizerなら、共同作業チャットを利用して、
 **関連情報**
 
 * [Adobe Campaignの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/get-started){target="_blank"}では、Adobe Campaign v8の概要を説明しています。
-* [Coworker](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"}は、Adobe Campaign v8でCoworkerと利用可能なスキルの概要を提供します。
+* [Coworker](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/coworker){target="_blank"}は、Adobe Campaign v8でCoworkerと利用可能なスキルの概要を提供します。
 * Campaign Web[&#128279;](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}のCoworkerは、Campaign WebからCoworkerを開く方法を説明し、提案されたプロンプトを一覧表示します。
 
 ## 最適化
