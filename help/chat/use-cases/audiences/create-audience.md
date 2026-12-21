@@ -3,9 +3,9 @@ title: CoworkerでSQLを使用してオーディエンスを作成する
 description: CoworkerでSQL オーディエンスを定義してサイズを設定する方法、Data Distillerのビルドを確認する方法、オーディエンスの更新をスケジュールする方法について説明します。
 keywords: パートナー、オーディエンス作成、SQL、Data Distiller、オーディエンス更新
 solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
-source-git-commit: 69cece8cc09f3233b13d8ece6227f7777f98f473
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '1699'
+source-wordcount: '1688'
 ht-degree: 1%
 ---
 # CoworkerでSQLを使用してオーディエンスを作成する
@@ -132,5 +132,5 @@ Coworkerに、スケジュールのリスト、スケジュールの一時停止
 
 次のガイドを使用して、オーディエンスを定義するクエリを準備し、確認します。
 
-- [同僚のSQL データ準備](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)は、SQLの記述、プレビュー、および調整の方法を示します。
-- [Execute Query in Coworker](../data-insights/sql-execution.md)は、オーディエンスを作成する前に、読み取り専用クエリを実行して結果を調べる方法を示しています。
+- [SQLを使用したデータの準備と管理](../data-management/sql-data-prep.md)は、SQLの記述、プレビュー、および調整方法を示します。
+- [Execute Distiller SQL Query in Coworker](../data-insights/sql-execution.md)は、オーディエンスを作成する前に、読み取り専用クエリを実行して結果を調べる方法を示しています。

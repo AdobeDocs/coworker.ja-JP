@@ -6,9 +6,9 @@ description: CX EnterpriseのAI ツールについてご確認ください。 CX
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 71888bd132daf8a826d611d39839a73161421c84
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '435'
+source-wordcount: '437'
 ht-degree: 21%
 ---
 
@@ -30,7 +30,7 @@ ht-degree: 21%
     - データインサイト {#data-insights}
       - [データ分析について](./chat/use-cases/data-insights/analytics-overview.md)
       - [データ分析に取り組む](./chat/use-cases/data-insights/analytics-chat.md)
-      - [クエリの実行](./chat/use-cases/data-insights/sql-execution.md)
+      - [Distiller SQL クエリの実行](./chat/use-cases/data-insights/sql-execution.md)
       - インテリジェントな実装と管理 {#intelligent-implementation-and-administration}
         - [概要](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [Adobe Experience Manager Sites導入計画](./chat/use-cases/data-insights/implementation-guide.md)

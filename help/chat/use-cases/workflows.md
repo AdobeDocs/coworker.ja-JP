@@ -4,7 +4,7 @@ title: 共同作業者チャットワークフロー
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
+source-git-commit: ddbc7bef9c57eb74ee031677ee56de685d50881c
 workflow-type: tm+mt
 source-wordcount: '9613'
 ht-degree: 9%
@@ -368,7 +368,7 @@ Adobe Workfront Chatを使用すれば、エクスペリエンスの閲覧、分
 | --- | --- | --- | --- | --- |
 | [最適化またはクリーンアップに値するデータを見つける](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | 最大のデータセット、使用頻度の低いデータセット、忘れられたデータセットを、クリーンアップやデータレイクの保持ポリシーの候補として表面化することで、エクスペリエンスイベントのデータを最適化できるかどうかを把握できます | `List datasets` | Adobe Experience Platform | 「データを最適化できる気がする」 <br> 「データの値の理解を支援」 <br> 「サンドボックスデータの最適化」 <br> 「サンドボックスデータセットのクリーンアップ」 |
 | [&#x200B; データセットの使用状況を調査し、保持を管理](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | データセットを詳細に分析し、そのデータセットがどのように使用されているかを確認したら、データレイクの潜在的な保持ポリシーの影響をモデル化し、何か変更する前にレビューと承認を行いながら、そのポリシーを設定、変更、削除します | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | 「Web イベントデータセットはどの程度積極的に使用されていますか？」 <br> 「このデータセットに60日間の保持期間を設定した場合、どのような影響があるでしょうか？」 |
-| [SQL](./data-management/sql-data-prep.md)を使用したデータの準備と管理 | 自然言語からSQLを生成し、クエリ結果をプレビューして、既存のクエリを最適化し、SQL エラーを診断および修正して、アラートを使用して定期的なクエリをスケジュールします | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | 「イベントタイプ別に顧客エンゲージメントを要約するSQL クエリを作成する」 <br> 「結果を変更せずにこのクエリを最適化する」 <br> 「このSQL エラーを診断して修正する」 <br> 「このクエリを毎日の実行にスケジュールし、失敗した場合は警告する」 |
+| [SQL](./data-management/sql-data-prep.md)を使用したデータの準備と管理 | 自然言語からSQLを生成し、クエリ結果をプレビューして、既存のクエリを最適化し、SQL エラーを診断および修正して、アラートを使用して定期的なクエリをスケジュールします | `SQL Data Prep` | Adobe Experience Platform | 「イベントタイプ別に顧客エンゲージメントを要約するSQL クエリを作成する」 <br> 「結果を変更せずにこのクエリを最適化する」 <br> 「このSQL エラーを診断して修正する」 <br> 「このクエリを毎日の実行にスケジュールし、失敗した場合は警告する」 |
 
 ## サンドボックスツール
 
