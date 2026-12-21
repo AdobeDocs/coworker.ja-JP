@@ -6,9 +6,9 @@ description: CX EnterpriseのAI ツールについてご確認ください。 CX
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
+source-git-commit: 71888bd132daf8a826d611d39839a73161421c84
 workflow-type: tm+mt
-source-wordcount: '428'
+source-wordcount: '435'
 ht-degree: 21%
 ---
 
@@ -30,6 +30,7 @@ ht-degree: 21%
     - データインサイト {#data-insights}
       - [データ分析について](./chat/use-cases/data-insights/analytics-overview.md)
       - [データ分析に取り組む](./chat/use-cases/data-insights/analytics-chat.md)
+      - [クエリの実行](./chat/use-cases/data-insights/sql-execution.md)
       - インテリジェントな実装と管理 {#intelligent-implementation-and-administration}
         - [概要](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [Adobe Experience Manager Sites導入計画](./chat/use-cases/data-insights/implementation-guide.md)
@@ -62,6 +63,7 @@ ht-degree: 21%
     - オーディエンス {#audiences}
       - [プラットフォームの健全性を評価し、オーディエンスを構築する](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [アイデアからアクティベーション可能なオーディエンスへ](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
+      - [SQLを使用したオーディエンスの作成](./chat/use-cases/audiences/create-audience.md)
       - [オーディエンスが急増/急減した理由？](./chat/use-cases/audiences/why-your-audience-size-changed.md)
       - [Adobe Campaign v8 オーディエンスの構築と検証](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - ジャーニー {#journeys}
