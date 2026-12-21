@@ -6,9 +6,9 @@ description: CX EnterpriseのAI ツールについてご確認ください。 CX
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 71888bd132daf8a826d611d39839a73161421c84
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '435'
+source-wordcount: '437'
 ht-degree: 21%
 ---
 
@@ -24,13 +24,13 @@ ht-degree: 21%
 - 共同作業者チャット {#chat}
   - [さらに詳しく](./chat/overview.md)
   - [同僚とのチャットを始める](./chat/ui-guide.md)
-  - {hide-from-toc}[遊び場での同僚のチャット &#x200B;](./playground-coworker-chat.md)
+  - {hide-from-toc}[遊び場での同僚のチャット ](./playground-coworker-chat.md)
   - ワークフロー {#use-cases}
     - [共同作業者チャットワークフロー](./chat/use-cases/workflows.md)
     - データインサイト {#data-insights}
       - [データ分析について](./chat/use-cases/data-insights/analytics-overview.md)
       - [データ分析に取り組む](./chat/use-cases/data-insights/analytics-chat.md)
-      - [クエリの実行](./chat/use-cases/data-insights/sql-execution.md)
+      - [Distiller SQL クエリの実行](./chat/use-cases/data-insights/sql-execution.md)
       - インテリジェントな実装と管理 {#intelligent-implementation-and-administration}
         - [概要](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [Adobe Experience Manager Sites導入計画](./chat/use-cases/data-insights/implementation-guide.md)
@@ -56,7 +56,7 @@ ht-degree: 21%
       - マーケティングの測定とアトリビューション {#marketing-measurement-and-attribution}
         - [概要](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
     - データオンボーディング {#data-onboarding}
-      - {hide-from-toc}[同僚とのデータのオンボーディング &#x200B;](./agents/data-onboarding-skill.md)
+      - {hide-from-toc}[同僚とのデータのオンボーディング ](./agents/data-onboarding-skill.md)
     - データ管理 {#data-management}
       - [SQLを使用したデータの準備と管理](./chat/use-cases/data-management/sql-data-prep.md)
       - [データレイクの管理](./chat/use-cases/data-management/manage-data-lake-retention.md)

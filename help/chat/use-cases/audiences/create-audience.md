@@ -3,9 +3,9 @@ title: CoworkerでSQLを使用してオーディエンスを作成する
 description: CoworkerでSQL オーディエンスを定義してサイズを設定する方法、Data Distillerのビルドを確認する方法、オーディエンスの更新をスケジュールする方法について説明します。
 keywords: パートナー、オーディエンス作成、SQL、Data Distiller、オーディエンス更新
 solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
-source-git-commit: 69cece8cc09f3233b13d8ece6227f7777f98f473
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '1699'
+source-wordcount: '1688'
 ht-degree: 1%
 ---
 # CoworkerでSQLを使用してオーディエンスを作成する
@@ -14,9 +14,9 @@ ht-degree: 1%
 >
 >Create Audienceは、2027年2月1日まで限られたキャパシティで利用できます。 それまでにアクセスが必要な場合は、アカウントチームにお問い合わせください。
 
-施策のために、データレイクの顧客データをAdobe Experience Platformオーディエンスに変換。 Adobe CX Enterprise Coworkerでは、独自のSQLを選定または提供する担当者を指定します。 Data Distillerの計算時間を使用せずに、メンバーシップ条件と推定オーディエンスサイズを確認してから[&#x200B; オーディエンスを作成](#create-an-audience)できます。
+施策のために、データレイクの顧客データをAdobe Experience Platformオーディエンスに変換。 Adobe CX Enterprise Coworkerでは、独自のSQLを選定または提供する担当者を指定します。 Data Distillerの計算時間を使用せずに、メンバーシップ条件と推定オーディエンスサイズを確認してから[ オーディエンスを作成](#create-an-audience)できます。
 
-顧客の選定または脱落に応じてメンバーシップを最新の状態に保つには、[定期的な更新をスケジュール &#x200B;](#keep-updated)します。
+顧客の選定または脱落に応じてメンバーシップを最新の状態に保つには、[定期的な更新をスケジュール ](#keep-updated)します。
 
 ## 前提条件 {#prerequisites}
 
@@ -101,7 +101,7 @@ Data Distillerの計算時間を確定する前に、オーディエンス条件
 
    Coworkerがオーディエンスを正常に作成した場合、作成したデータセットのオーディエンス名とIDがレポートされます。 Adobe Experience Platformでオーディエンスを検索するには、**[!UICONTROL Audiences]**&#x200B;を開き、**[!UICONTROL Data Distiller]**&#x200B;のオリジンでフィルタリングし、Coworkerが報告したオーディエンス名を探します。
 
-   リクエストが失敗した場合、Coworkerは元のエラーメッセージを表示し、何を変更するかを説明し、再試行をオファーします。 再試行する前に問題を修正してください。 一般的なエラーのヘルプについては、[&#x200B; トラブルシューティング &#x200B;](#troubleshoot)を参照してください。
+   リクエストが失敗した場合、Coworkerは元のエラーメッセージを表示し、何を変更するかを説明し、再試行をオファーします。 再試行する前に問題を修正してください。 一般的なエラーのヘルプについては、[ トラブルシューティング ](#troubleshoot)を参照してください。
 
 ## オーディエンスを最新の状態に保つ {#keep-updated}
 
@@ -132,5 +132,5 @@ Coworkerに、スケジュールのリスト、スケジュールの一時停止
 
 次のガイドを使用して、オーディエンスを定義するクエリを準備し、確認します。
 
-- [同僚のSQL データ準備](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)は、SQLの記述、プレビュー、および調整の方法を示します。
-- [Execute Query in Coworker](../data-insights/sql-execution.md)は、オーディエンスを作成する前に、読み取り専用クエリを実行して結果を調べる方法を示しています。
+- [SQLを使用したデータの準備と管理](../data-management/sql-data-prep.md)は、SQLの記述、プレビュー、および調整方法を示します。
+- [Execute Distiller SQL Query in Coworker](../data-insights/sql-execution.md)は、オーディエンスを作成する前に、読み取り専用クエリを実行して結果を調べる方法を示しています。
