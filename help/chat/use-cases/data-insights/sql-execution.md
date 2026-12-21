@@ -32,7 +32,7 @@ Execute Distiller SQL Queryは、リクエストごとに1つの`SELECT`また�
 | データを記述または変更するその他のステートメント | × |
 | 1回のリクエストで複数のステートメントを返す | × |
 
-Execute Distiller SQL Queryは、書き込みや大きな書き出しをサポートしていません。 クエリの結果をExperience Platform データセットとして保存するには、[&#x200B; クエリの結果から出力データセットを生成](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets)を参照してください。
+Execute Distiller SQL Queryは、書き込みや大きな書き出しをサポートしていません。 クエリの結果をExperience Platform データセットとして保存するには、[&#x200B; クエリの結果から出力データセットを生成](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/create-datasets)を参照してください。
 
 ## 制限 {#limits}
 
@@ -57,7 +57,7 @@ Distiller SQL Queryを実行するウォーム インタラクティブ Query Se
 
 クエリが制限を超える結果行を生成する場合、Coworkerはその制限までの行のみを返します。 制限と同じ数の行を持つ結果は、まだ完了できます。
 
-一致するレコードの合計数が必要な場合は、同じフィルターで`COUNT(*)` クエリを実行するようにCoworkerに依頼します。 カテゴリ別の合計を表示するには、データを`GROUP BY`で集計します。 個々のレコードを検査するには、フィルターを使用してクエリを絞り込みます。 クエリの結果をデータセットとして保存するには、[&#x200B; クエリの結果から出力データセットを生成](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets)を参照してください。
+一致するレコードの合計数が必要な場合は、同じフィルターで`COUNT(*)` クエリを実行するようにCoworkerに依頼します。 カテゴリ別の合計を表示するには、データを`GROUP BY`で集計します。 個々のレコードを検査するには、フィルターを使用してクエリを絞り込みます。 クエリの結果をデータセットとして保存するには、[&#x200B; クエリの結果から出力データセットを生成](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/create-datasets)を参照してください。
 
 ### 同時実行 {#concurrency}
 

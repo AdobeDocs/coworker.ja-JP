@@ -26,13 +26,13 @@ CoworkerでSQL Data Prepを使用する前に、次のことを確認してく�
 
 ## 基本を学ぶ {#get-started}
 
-最初に、Coworkerを開き、達成したいSQL タスクまたは結果を説明する自然言語リクエストを入力します。 [&#x200B; クエリサービス UI](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/overview)から直接共同作業者との会話を開始することもできます。
+最初に、Coworkerを開き、達成したいSQL タスクまたは結果を説明する自然言語リクエストを入力します。 [&#x200B; クエリサービス UI](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/overview)から直接共同作業者との会話を開始することもできます。
 
 リクエストで使用するデータセットを特定できます。 タスクを完了するために追加情報が必要な場合は、続行する前にフォローアップで質問することができます。
 
 CoworkerがSQLを生成または更新した後、会話を続行して結果をプレビューしたり、クエリを調整したり、保存したり、繰り返し実行のためにスケジュールしたりできます。
 
-Coworker インターフェイスの使用に関するガイダンスについては、[Coworker UI ガイド &#x200B;](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide)を参照してください。
+Coworker インターフェイスの使用に関するガイダンスについては、[Coworker UI ガイド &#x200B;](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide)を参照してください。
 
 ## サポートされている機能 {#supported-capabilities}
 
@@ -59,7 +59,7 @@ SQL データ準備は、次のタスクに使用できます。
 
 同僚は、適切なデータセットの特定やスケジュールのタイムゾーンの確認など、追加の情報が必要な場合、フォローアップで質問することができます。
 
-クエリのプレビューでは、最大5行が返されます。 Experience Platformで直接クエリを実行して操作するには、[&#x200B; クエリエディターUI ガイド &#x200B;](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)を参照してください。
+クエリのプレビューでは、最大5行が返されます。 Experience Platformで直接クエリを実行して操作するには、[&#x200B; クエリエディターUI ガイド &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/user-guide)を参照してください。
 
 読み取り専用クエリを実行し、Coworkerのプレビュー制限を超える結果を取得するには、[Distiller SQL クエリの実行](../data-insights/sql-execution.md)を参照してください。
 
@@ -132,7 +132,7 @@ Coworkerに変更の説明を依頼し、元のSQLと最適化されたSQLを比
 
 SQL オーサリング機能を通じて生成されたSQLは、既に最適化されています。 最適化のために新しく生成されたSQLを別途送信する必要はありません。
 
-SQL構文とサポートされているコマンドについては、[&#x200B; クエリサービス SQL リファレンス &#x200B;](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)を参照してください。
+SQL構文とサポートされているコマンドについては、[&#x200B; クエリサービス SQL リファレンス &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/query/sql/overview)を参照してください。
 
 ### SQL エラーの診断と修正 {#diagnose-sql-errors}
 
@@ -175,7 +175,7 @@ Coworkerがクエリを修正したら、クエリを実行して結果をプレ
 
 ![保存されたテンプレート、スケジュール、タイムゾーン、終了日、スケジュールの状態、失敗アラートなど、スケジュールされたSQL クエリを確認する同僚の応答](../../assets/sql-data-prep/schedule-query.png)
 
-クエリスケジュール、繰り返し設定、出力データセット、およびアラートについて詳しくは、[&#x200B; クエリスケジュール &#x200B;](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)を参照してください。
+クエリスケジュール、繰り返し設定、出力データセット、およびアラートについて詳しくは、[&#x200B; クエリスケジュール &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/query-schedules)を参照してください。
 
 ## 次の手順 {#next-steps}
 
@@ -187,6 +187,6 @@ Coworkerがクエリを修正したら、クエリを実行して結果をプレ
 基礎となるData Distiller機能とQuery Service機能について詳しくは、次のガイドを参照してください。
 
 - [Data Distillerの概要](https://experienceleague.adobe.com/ja/docs/experience-platform/query/data-distiller/overview)
-- [クエリエディターUI ガイド](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
-- [クエリスケジュール](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)
-- [クエリサービス SQL リファレンス](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)
+- [クエリエディターUI ガイド](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/user-guide)
+- [クエリスケジュール](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/query-schedules)
+- [クエリサービス SQL リファレンス](https://experienceleague.adobe.com/ja/docs/experience-platform/query/sql/overview)
