@@ -132,5 +132,5 @@ Coworkerに、スケジュールのリスト、スケジュールの一時停止
 
 次のガイドを使用して、オーディエンスを定義するクエリを準備し、確認します。
 
-- [同僚のSQL データ準備](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)は、SQLの記述、プレビュー、および調整の方法を示します。
+- [同僚のSQL データ準備](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)は、SQLの記述、プレビュー、および調整の方法を示します。
 - [Execute Query in Coworker](../data-insights/sql-execution.md)は、オーディエンスを作成する前に、読み取り専用クエリを実行して結果を調べる方法を示しています。

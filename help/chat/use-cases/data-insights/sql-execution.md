@@ -32,7 +32,7 @@ Adobe Experience Platformのデータに関する質問に答えるには、Adob
 | データを記述または変更するその他のステートメント | × |
 | 1回のリクエストで複数のステートメントを返す | × |
 
-実行クエリでは、書き込みや大きな書き出しはサポートされていません。 クエリの結果をExperience Platform データセットとして保存するには、[&#x200B; クエリの結果から出力データセットを生成](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets)を参照してください。
+実行クエリでは、書き込みや大きな書き出しはサポートされていません。 クエリの結果をExperience Platform データセットとして保存するには、[&#x200B; クエリの結果から出力データセットを生成](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/create-datasets)を参照してください。
 
 ## 制限 {#limits}
 
@@ -48,7 +48,7 @@ Adobe Experience Platformのデータに関する質問に答えるには、Adob
 
 ### 結果サイズ {#result-size}
 
-クエリを絞り込む際、[SQL データ準備](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)は最大5行までプレビューできます。 クエリを実行してクエリを実行する場合、結果には次の制限が適用されます。
+クエリを絞り込む際、[SQL データ準備](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)は最大5行までプレビューできます。 クエリを実行してクエリを実行する場合、結果には次の制限が適用されます。
 
 | 設定 | 値 |
 | --- | --- |
@@ -57,7 +57,7 @@ Adobe Experience Platformのデータに関する質問に答えるには、Adob
 
 クエリが制限を超える結果行を生成する場合、Coworkerはその制限までの行のみを返します。 制限と同じ数の行を持つ結果は、まだ完了できます。
 
-一致するレコードの合計数が必要な場合は、同じフィルターで`COUNT(*)` クエリを実行するようにCoworkerに依頼します。 カテゴリ別の合計を表示するには、データを`GROUP BY`で集計します。 個々のレコードを検査するには、フィルターを使用してクエリを絞り込みます。 クエリの結果をデータセットとして保存するには、[&#x200B; クエリの結果から出力データセットを生成](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets)を参照してください。
+一致するレコードの合計数が必要な場合は、同じフィルターで`COUNT(*)` クエリを実行するようにCoworkerに依頼します。 カテゴリ別の合計を表示するには、データを`GROUP BY`で集計します。 個々のレコードを検査するには、フィルターを使用してクエリを絞り込みます。 クエリの結果をデータセットとして保存するには、[&#x200B; クエリの結果から出力データセットを生成](https://experienceleague.adobe.com/ja/docs/experience-platform/query/ui/create-datasets)を参照してください。
 
 ### 同時実行 {#concurrency}
 
@@ -84,5 +84,5 @@ Adobe Experience Platformでアクセスする権限を既に持っているデ�
 
 関連する同僚のワークフローについては、次のガイドを参照してください。
 
-- [同僚でのSQL データの準備](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
+- [同僚でのSQL データの準備](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
 - [CoworkerでSQLを使用してオーディエンスを作成する](../audiences/create-audience.md)
