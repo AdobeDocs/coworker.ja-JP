@@ -1,5 +1,5 @@
 ---
-title: データレイクの管理
+title: データ管理エージェントのスキルでデータレイクのリテンションを管理する
 description: CX Coworkerを使用して、最適化する価値のあるエクスペリエンスイベントデータを特定し、データセットの使用と保持の影響を分析し、データレイクリテンションポリシーを管理する方法を説明します。
 role: Developer
 level: Beginner, Intermediate
@@ -7,20 +7,20 @@ doc-type: Feature Video
 duration: 160
 last-substantial-update: 2026-10-09
 jira: KT-22762
-source-git-commit: 0ef1f562174f53393bab97a0d0c91c666810aa20
+source-git-commit: e8dc630f0e39e274676bc3dc8340cd7c0a1b0f34
 workflow-type: tm+mt
-source-wordcount: '1316'
+source-wordcount: '1329'
 ht-degree: 1%
 ---
-# データレイクの管理
+# データ管理エージェントのスキルでデータレイクのリテンションを管理する {#manage-data-lake-retention}
 
-CX Coworkerを使用して、サンドボックス内のエクスペリエンスイベント データの価値を把握し、最適化から恩恵を受ける可能性のあるデータを特定します。 サンドボックスのデータの最適化やデータセットのクリーンアップをCoworkerに依頼するなど、幅広いリクエストから始めることができます。 Coworkerは、Data Management Agentを使用して、調査する価値のあるデータセットを抽出し、データセットがどの程度積極的に使用されたかを分析し、保持期間の影響をモデル化し、必要に応じてデータレイクの保持ポリシーの管理を支援します。
+CX Coworkerを使用して、サンドボックス内のエクスペリエンスイベント データの価値を把握し、最適化から恩恵を受ける可能性のあるデータを特定します。 サンドボックスのデータの最適化やデータセットのクリーンアップをCoworkerに依頼するなど、幅広いリクエストから始めることができます。 Coworkerは、データ管理エージェントのスキルを活用して、調査に値するデータセットを抽出し、データセットがどの程度積極的に使用されたかを分析し、保持期間の影響をモデル化し、必要に応じてデータレイクの保持ポリシーを管理するのに役立ちます。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504097?captions=jpn&learn=on)
 
 ## 始める前に {#before-you-begin}
 
-確認したいデータセットが含まれているサンドボックスで作業していることを確認します。 また、Data Management Agentと必要なAdobe Experience Platform権限へのアクセス権も必要です。 [Data Management Agentの前提条件](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites)を参照してください。
+確認したいデータセットが含まれているサンドボックスで作業していることを確認します。 また、Data Management Agentのスキルと必要なAdobe Experience Platform権限へのアクセス権も必要です。 [&#x200B; データ管理エージェントのスキルの前提条件](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites)を参照してください。
 
 ## サンドボックス内のデータを最適化 {#optimize-data-in-your-sandbox}
 
@@ -99,7 +99,7 @@ CX Coworkerを使用して、サンドボックス内のエクスペリエンス
 
 ## ベストプラクティス {#best-practices}
 
-Data Management Agentを使用する場合は、次の点に注意してください。
+データ管理担当者のスキルを使用する際は、次の点に留意してください。
 
 - **幅広い目標から始めます。** どのデータセットに注意を払う必要があるかわからない場合は、Coworkerに質問して、データの価値を理解したり、サンドボックス内のデータを最適化したりしてもらいましょう。 「データセットのリスト」スキルを使用して、個々のデータセットを分析する前に、最近の使用回数が少ないまたは少ないことを示すシグナルを含むデータセットを特定します。
 - **確認する前に、影響プレビューを確認してください。** リテンションの変更を承認する前に、何を保持および削除するかを確認します。
@@ -107,4 +107,4 @@ Data Management Agentを使用する場合は、次の点に注意してくだ�
 
 ## 次の手順 {#next-steps}
 
-Data Management Agentのスキル、スコープ、動作および制限について詳しくは、[Data Management Agentの概要](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management)を参照してください。 Adobe Experience Platformでのデータレイク保持ポリシーの仕組みについて詳しくは、[Experience Event データセット保持（TTL）ガイド &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide)を参照してください。
+データ管理エージェント型スキルの範囲、動作、制限について詳しくは、[&#x200B; データ管理エージェント型スキルの概要](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management)を参照してください。 Adobe Experience Platformでのデータレイク保持ポリシーの仕組みについて詳しくは、[Experience Event データセット保持（TTL）ガイド &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide)を参照してください。
